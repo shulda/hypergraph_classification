@@ -1,0 +1,34 @@
+coverage/wave2/cubes_final.tsv: OK
+sources.jsonl: OK
+sources.txt: OK
+rules.txt: OK
+pool.bin: OK
+reasons-7.bin: OK
+remaining.bin: OK
+small-rules.txt: OK
+small-reasons-2126.bin: OK
+remaining_final.bin: OK
+PASS sources 0 320 cited rules 7680 distinct required images 7680 sec 1.593
+PASS sources 320 640 cited rules 7680 distinct required images 7680 sec 1.939
+PASS sources 640 960 cited rules 7680 distinct required images 7680 sec 1.735
+PASS sources 960 1279 cited rules 7644 distinct required images 7644 sec 3.163
+PASS pool 4714117 excluded 1075349 bounded_excluded 465858 unbounded_excluded 609491 remaining 3638768 bounded_remaining 1373686 unbounded_remaining 2265082 used_rules 13088
+2 1
+3 17
+4 2108
+PASS patterns 0 2126 F/M witness legality and exhaustiveness, canonical representatives; sec 4.85728
+PASS pool 3638768 excluded 730622 AP4 0 AP5 3426 AP6 727196 bounded_excluded 224818 unbounded_excluded 505804 remaining 2908146 bounded_remaining 1148868 unbounded_remaining 1759278 used_patterns 1947
+PASS canonical orbits 4714117 labelled mass 112656984 bounded orbits 1839544 bounded labelled mass 43949795 sec 0.207287
+PASS canonical orbits 2908146 labelled mass 69491392 bounded orbits 1148868 bounded labelled mass 27442550 sec 0.121882
+PASS 128 sampled residual masks against independent per-mask AP4--6 solver, seed 20261210
+sources.jsonl: OK
+sources.txt: OK
+rules.txt: OK
+pool.bin: OK
+reasons-7.bin: OK
+remaining.bin: OK
+small-rules.txt: OK
+small-reasons-2126.bin: OK
+remaining_final.bin: OK
+PASS final census [('negative', 34156410778, 1424270623), ('positive', 133836198, 5594095), ('open', 69491392, 2908146), ('bounded_open', 27442550, 1148868), ('unbounded_open', 42048842, 1759278)]
+PASS wave3 reproduction/audit

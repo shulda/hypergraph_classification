@@ -1,0 +1,4 @@
+// Regression only: compare residual masks with the older independent AP4--6 per-mask tester.
+#include <cassert>
+#include "ap6lib.cpp"
+int main(int argc,char**argv){assert(argc==3);ifstream f(argv[1],ios::binary|ios::ate);assert(f&&f.tellg()%8==0);vector<uint64_t>xs(f.tellg()/8);f.seekg(0);f.read(reinterpret_cast<char*>(xs.data()),8*xs.size());assert(f);Model M(4);Six S(M);mt19937_64 rng(20261210);int N=stoi(argv[2]);assert(N>0&&size_t(N)<=xs.size());for(int i=0;i<N;i++){size_t k=rng()%xs.size();auto m=xs[k];auto r=M.test(m);assert(r[2]&&r[4]);S.init(m);for(auto d:S.diagrams){if(all_of(d.begin(),d.end(),[&](int p){return S.pairs[p][0]==S.pairs[p][1];}))continue;assert(S.sat(d)||!S.factors(d));}}cout<<"PASS "<<N<<" sampled residual masks against independent per-mask AP4--6 solver, seed 20261210\n";}
