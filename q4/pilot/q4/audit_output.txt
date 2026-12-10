@@ -1,0 +1,1 @@
+Verified: {'forest': 34, 'mono': 250, 'finite AP': 19} total 303

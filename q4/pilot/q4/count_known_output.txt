@@ -1,0 +1,3 @@
+constant orbits 5593616
+rank-one split 1 268
+rank-one split 2 72

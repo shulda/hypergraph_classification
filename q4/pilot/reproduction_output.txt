@@ -1,0 +1,14 @@
+q=2 unordered_pair_diagrams=66 tested=6 pre_SAP=5 AP6+previous=2 SAP6+previous=1 sec=7.5083e-05
+q=3 unordered_pair_diagrams=2451 tested=1983 pre_SAP=1683 AP6+previous=172 SAP6+previous=160 sec=0.0411024
+q=4 unordered_pair_diagrams=45475 tested=6820 pre_SAP=5999 AP6+previous=303 SAP6+previous=292 sec=0.466904
+q=5 unordered_pair_diagrams=493725 tested=6423 pre_SAP=5879 AP6+previous=160 SAP6+previous=152 sec=2.76876
+Decoded 303 sample witnesses, 1761 CEGAR witnesses, and one additional AP witness.
+Original sample masks matched: 303
+Verified: {'forest': 34, 'mono': 250, 'finite AP': 19} total 303
+input certificates 6820 distinct cube orbits 6246 lengths {7: 6, 8: 24, 9: 44, 10: 192, 11: 259, 12: 398, 13: 698, 14: 857, 15: 950, 16: 882, 17: 752, 18: 523, 19: 340, 20: 177, 21: 96, 22: 25, 23: 17, 24: 4, 25: 1, 26: 1} time 5.408
+learned.jsonl 6246 1.74
+cegar_500.jsonl 500 1.907
+cegar_453.jsonl 453 2.123
+cegar_808.jsonl 808 2.536
+all cubes and additional witness verified {'learned.jsonl': 6246, 'cegar_500.jsonl': 500, 'cegar_453.jsonl': 453, 'cegar_808.jsonl': 808, 'newpar': 1} 2.703
+{'mask': 1098456831, 'D': (0, 1), 'sets': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 2, 3, 3, 2, 1]}

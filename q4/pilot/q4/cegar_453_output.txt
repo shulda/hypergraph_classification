@@ -1,0 +1,26 @@
+seed cubes 93510 aux 3796 formula chars 10585284
+step 1 {'AP6': 1} elapsed 2.43
+step 21 {'AP6': 17, 'SAT': 3, 'mono': 1} elapsed 2.71
+step 41 {'AP6': 34, 'SAT': 6, 'mono': 1} elapsed 2.96
+step 61 {'AP6': 49, 'SAT': 9, 'mono': 1, 'forest': 2} elapsed 3.36
+step 81 {'AP6': 69, 'SAT': 9, 'mono': 1, 'forest': 2} elapsed 3.51
+step 101 {'AP6': 86, 'SAT': 12, 'mono': 1, 'forest': 2} elapsed 3.86
+step 121 {'AP6': 96, 'SAT': 22, 'mono': 1, 'forest': 2} elapsed 4.54
+step 141 {'AP6': 105, 'SAT': 33, 'mono': 1, 'forest': 2} elapsed 5.49
+step 161 {'AP6': 118, 'SAT': 40, 'mono': 1, 'forest': 2} elapsed 6.35
+step 181 {'AP6': 135, 'SAT': 43, 'mono': 1, 'forest': 2} elapsed 6.68
+step 201 {'AP6': 154, 'SAT': 44, 'mono': 1, 'forest': 2} elapsed 6.88
+step 221 {'AP6': 170, 'SAT': 48, 'mono': 1, 'forest': 2} elapsed 7.24
+step 241 {'AP6': 182, 'SAT': 56, 'mono': 1, 'forest': 2} elapsed 7.99
+step 261 {'AP6': 195, 'SAT': 63, 'mono': 1, 'forest': 2} elapsed 8.56
+step 281 {'AP6': 212, 'SAT': 66, 'mono': 1, 'forest': 2} elapsed 8.86
+step 301 {'AP6': 229, 'SAT': 69, 'mono': 1, 'forest': 2} elapsed 9.5
+step 321 {'AP6': 243, 'SAT': 74, 'mono': 1, 'forest': 3} elapsed 11.3
+step 341 {'AP6': 263, 'SAT': 74, 'mono': 1, 'forest': 3} elapsed 11.49
+step 361 {'AP6': 282, 'SAT': 74, 'mono': 1, 'forest': 4} elapsed 11.69
+step 381 {'AP6': 299, 'SAT': 77, 'mono': 1, 'forest': 4} elapsed 12.22
+step 401 {'AP6': 317, 'SAT': 77, 'mono': 1, 'forest': 6} elapsed 12.41
+step 421 {'AP6': 335, 'SAT': 77, 'mono': 2, 'forest': 7} elapsed 12.65
+step 441 {'AP6': 355, 'SAT': 77, 'mono': 2, 'forest': 7} elapsed 12.84
+OPEN 1098456831
+end {'AP6': 367, 'SAT': 77, 'mono': 2, 'forest': 7} elapsed 13.74

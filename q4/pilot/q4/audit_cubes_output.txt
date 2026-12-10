@@ -1,0 +1,5 @@
+learned.jsonl 6246 1.675
+cegar_500.jsonl 500 1.846
+cegar_453.jsonl 453 2.055
+cegar_808.jsonl 808 2.444
+all cubes and additional witness verified {'learned.jsonl': 6246, 'cegar_500.jsonl': 500, 'cegar_453.jsonl': 453, 'cegar_808.jsonl': 808, 'newpar': 1} 2.597

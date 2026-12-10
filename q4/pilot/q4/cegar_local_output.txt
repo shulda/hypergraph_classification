@@ -1,0 +1,44 @@
+seed cubes 104262 aux 3796 formula chars 12104164
+step 1 {'AP6': 1} elapsed 3.05
+step 21 {'AP6': 20, 'forest': 1} elapsed 3.2
+step 41 {'AP6': 40, 'forest': 1} elapsed 3.34
+step 61 {'AP6': 51, 'forest': 2, 'SAT': 8} elapsed 4.16
+step 81 {'AP6': 68, 'forest': 3, 'SAT': 10} elapsed 4.45
+step 101 {'AP6': 87, 'forest': 3, 'SAT': 11} elapsed 4.66
+step 121 {'AP6': 102, 'forest': 5, 'SAT': 14} elapsed 5.12
+step 141 {'AP6': 119, 'forest': 5, 'SAT': 17} elapsed 5.5
+step 161 {'AP6': 133, 'forest': 6, 'SAT': 21, 'mono': 1} elapsed 5.96
+step 181 {'AP6': 153, 'forest': 6, 'SAT': 21, 'mono': 1} elapsed 6.08
+step 201 {'AP6': 172, 'forest': 6, 'SAT': 21, 'mono': 2} elapsed 6.23
+step 221 {'AP6': 192, 'forest': 6, 'SAT': 21, 'mono': 2} elapsed 6.36
+step 241 {'AP6': 211, 'forest': 7, 'SAT': 21, 'mono': 2} elapsed 6.5
+step 261 {'AP6': 226, 'forest': 9, 'SAT': 24, 'mono': 2} elapsed 6.82
+step 281 {'AP6': 246, 'forest': 9, 'SAT': 24, 'mono': 2} elapsed 6.94
+step 301 {'AP6': 266, 'forest': 9, 'SAT': 24, 'mono': 2} elapsed 7.07
+step 321 {'AP6': 286, 'forest': 9, 'SAT': 24, 'mono': 2} elapsed 7.2
+step 341 {'AP6': 301, 'forest': 12, 'SAT': 26, 'mono': 2} elapsed 7.49
+step 361 {'AP6': 320, 'forest': 12, 'SAT': 27, 'mono': 2} elapsed 7.69
+step 381 {'AP6': 333, 'forest': 14, 'SAT': 31, 'mono': 3} elapsed 8.22
+step 401 {'AP6': 350, 'forest': 14, 'SAT': 33, 'mono': 4} elapsed 8.49
+step 421 {'AP6': 370, 'forest': 14, 'SAT': 33, 'mono': 4} elapsed 8.61
+step 441 {'AP6': 390, 'forest': 14, 'SAT': 33, 'mono': 4} elapsed 8.76
+step 461 {'AP6': 409, 'forest': 14, 'SAT': 33, 'mono': 5} elapsed 8.89
+step 481 {'AP6': 427, 'forest': 14, 'SAT': 33, 'mono': 7} elapsed 9.04
+step 501 {'AP6': 442, 'forest': 15, 'SAT': 36, 'mono': 8} elapsed 9.41
+step 521 {'AP6': 456, 'forest': 16, 'SAT': 41, 'mono': 8} elapsed 9.89
+step 541 {'AP6': 472, 'forest': 18, 'SAT': 43, 'mono': 8} elapsed 10.18
+step 561 {'AP6': 489, 'forest': 19, 'SAT': 45, 'mono': 8} elapsed 10.46
+step 581 {'AP6': 504, 'forest': 20, 'SAT': 49, 'mono': 8} elapsed 10.82
+step 601 {'AP6': 511, 'forest': 21, 'SAT': 60, 'mono': 9} elapsed 11.82
+step 621 {'AP6': 522, 'forest': 22, 'SAT': 68, 'mono': 9} elapsed 12.43
+step 641 {'AP6': 538, 'forest': 24, 'SAT': 70, 'mono': 9} elapsed 12.73
+step 661 {'AP6': 545, 'forest': 24, 'SAT': 81, 'mono': 11} elapsed 13.56
+step 681 {'AP6': 557, 'forest': 24, 'SAT': 89, 'mono': 11} elapsed 14.28
+step 701 {'AP6': 564, 'forest': 27, 'SAT': 98, 'mono': 12} elapsed 15.09
+step 721 {'AP6': 579, 'forest': 29, 'SAT': 101, 'mono': 12} elapsed 15.52
+step 741 {'AP6': 596, 'forest': 30, 'SAT': 103, 'mono': 12} elapsed 15.8
+step 761 {'AP6': 612, 'forest': 31, 'SAT': 106, 'mono': 12} elapsed 16.22
+step 781 {'AP6': 630, 'forest': 32, 'SAT': 107, 'mono': 12} elapsed 16.43
+step 801 {'AP6': 648, 'forest': 32, 'SAT': 109, 'mono': 12} elapsed 16.66
+OPEN 181750481
+end {'AP6': 651, 'forest': 32, 'SAT': 113, 'mono': 12} elapsed 18.16
