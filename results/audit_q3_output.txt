@@ -1,0 +1,2 @@
+Verified finite negative certificates: {(2, 'AP'): 214, (2, 'SAP'): 161, (3, 'AP'): 2116, (3, 'SAP'): 613, (4, 'AP'): 1811, (4, 'SAP'): 271, (5, 'AP'): 119, (5, 'SAP'): 8}
+Survivor file: 53 AP candidates, 52 SAP candidates (not positive certificates).
