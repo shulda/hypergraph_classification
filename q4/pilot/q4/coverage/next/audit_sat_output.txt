@@ -1,0 +1,2 @@
+PASS {5: 218, 6: 6} verified SAT certificates 224 covered sample 230 total corpus 735137 elapsed 4.533
+corpus hash aaa1388095f3f8ea782d636519959e2adaaa8fc62916818cba912e3f2dd2ffd0

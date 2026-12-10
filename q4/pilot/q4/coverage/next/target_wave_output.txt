@@ -1,0 +1,5 @@
+{'base5': 49, 'base6': 1} sec 2.298
+{'base5': 96, 'base6': 3, 'covered': 1} sec 4.67
+{'base5': 144, 'base6': 5, 'covered': 1} sec 7.019
+{'base5': 191, 'base6': 5, 'covered': 4} sec 8.743
+END {'base5': 218, 'base6': 6, 'covered': 6} tested or covered 230 sec 10.011

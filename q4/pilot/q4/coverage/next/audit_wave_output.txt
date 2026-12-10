@@ -1,0 +1,5 @@
+verified 5000 elapsed 2.016
+verified 10000 elapsed 3.84
+verified 15000 elapsed 5.759
+PASS {'AP6': 19715, 'AP5': 57} total 19772 old cubes 282677 new cubes 729761 new distinct images 447084 elapsed 10.821
+corpus hash 5020638d897627d8fa624f907097047bede64500e9132662f1a8faf2766c2e73 witness hash 4063bdf8fdaabcfecc8e7ea6a61ef87368671a8ef607537968e5aac53267ac5b
