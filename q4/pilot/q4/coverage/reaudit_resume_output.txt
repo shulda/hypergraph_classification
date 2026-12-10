@@ -1,0 +1,1 @@
+PASS: 119 new canonical non-AP masks; independent cube and full-condition audit: {'AP6': 22, 'SAT': 80, 'exact': 118, 'forest': 10, 'mono': 7}

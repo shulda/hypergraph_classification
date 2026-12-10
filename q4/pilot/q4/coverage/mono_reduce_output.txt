@@ -1,0 +1,2 @@
+distinct expanded cubes 341508 H keys 8177 cached masks CacheInfo(hits=114662, misses=3820, maxsize=None, currsize=3820) elapsed 0.774
+subsumption cubes 74232 H keys 6877 elapsed 1.196

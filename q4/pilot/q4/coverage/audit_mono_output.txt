@@ -1,0 +1,1 @@
+PASS 1817 sparse patterns 116665 hitting sets 341508 distinct labelled cubes 74232 retained

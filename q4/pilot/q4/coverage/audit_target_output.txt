@@ -1,0 +1,1 @@
+PASS {('SAT', 5): 79, ('SAT', 6): 1} verified explicit witnesses 80 all 120 targets covered labelled cubes 1920 sec 0.106

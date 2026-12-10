@@ -1,0 +1,5 @@
+{'SAT': 18, 'covered': 2} sec 1.212
+{'SAT': 46, 'covered': 14} sec 2.264
+{'SAT': 57, 'covered': 23} sec 2.659
+{'SAT': 80, 'covered': 40} sec 3.836
+END {'SAT': 80, 'covered': 40} sec 3.836

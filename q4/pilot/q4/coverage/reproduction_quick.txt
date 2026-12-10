@@ -1,0 +1,43 @@
+q=2 unordered_pair_diagrams=66 tested=6 pre_SAP=5 AP6+previous=2 SAP6+previous=1 sec=7.1398e-05
+q=3 unordered_pair_diagrams=2451 tested=1983 pre_SAP=1683 AP6+previous=172 SAP6+previous=160 sec=0.034332
+q=4 unordered_pair_diagrams=45475 tested=6820 pre_SAP=5999 AP6+previous=303 SAP6+previous=292 sec=0.452308
+q=5 unordered_pair_diagrams=493725 tested=6423 pre_SAP=5879 AP6+previous=160 SAP6+previous=152 sec=2.51838
+Decoded 303 sample witnesses, 1761 CEGAR witnesses, and one additional AP witness.
+Original sample masks matched: 303
+Verified: {'forest': 34, 'mono': 250, 'finite AP': 19} total 303
+input certificates 6820 distinct cube orbits 6246 lengths {7: 6, 8: 24, 9: 44, 10: 192, 11: 259, 12: 398, 13: 698, 14: 857, 15: 950, 16: 882, 17: 752, 18: 523, 19: 340, 20: 177, 21: 96, 22: 25, 23: 17, 24: 4, 25: 1, 26: 1} time 4.914
+learned.jsonl 6246 1.496
+cegar_500.jsonl 500 1.668
+cegar_453.jsonl 453 1.901
+cegar_808.jsonl 808 2.286
+all cubes and additional witness verified {'learned.jsonl': 6246, 'cegar_500.jsonl': 500, 'cegar_453.jsonl': 453, 'cegar_808.jsonl': 808, 'newpar': 1} 2.431
+{'mask': 1098456831, 'D': (0, 1), 'sets': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 2, 3, 3, 2, 1]}
+PASS: 119 new canonical non-AP masks; independent cube and full-condition audit: {'AP6': 22, 'SAT': 80, 'exact': 118, 'forest': 10, 'mono': 7}
+PASS: all 6 strategies, 544 labelled masks, 138 nonconstant nonparity orbits (10 + 128).
+Orbit sizes: {12: 4, 24: 134}
+PASS: 138 relative completion bounds (128 asymmetric, 10 symmetric); sharp locally legal 5-vertex homomorphism obstruction in every case.
+negative orbits 8119 negative labelled cubes 194040 positive labelled cubes 65
+order [1, 2, 3, 10, 16, 19, 21, 22, 26, 29, 31, 33, 0, 20, 30, 34, 14, 5, 6, 8, 11, 12, 13, 15, 17, 18, 24, 27, 28, 4, 7, 9, 23, 25, 32]
+upper word stores 52865161440
+default (0, 0) patterns 197 nontrivial 34 cubes 1556 time 0.009
+default (0, 1) patterns 1200 nontrivial 449 cubes 18735 time 0.063
+default (1, 1) patterns 1728 nontrivial 953 cubes 59479 time 0.245
+default (1, 2) patterns 2731 nontrivial 1817 cubes 116665 time 0.49
+COMPLETE 2731 1817 116665 time 0.49
+distinct expanded cubes 341508 H keys 8177 cached masks CacheInfo(hits=114662, misses=3820, maxsize=None, currsize=3820) elapsed 0.725
+subsumption cubes 74232 H keys 6877 elapsed 1.097
+PASS 1817 sparse patterns 116665 hitting sets 341508 distinct labelled cubes 74232 retained
+PASS {'baseline': 6923, 'adaptive': 679} distinct learned labelled cubes 16212 all baseline negatives covered; survivor lists equal sec 2.654
+PASS {('SAT', 5): 79, ('SAT', 6): 1} verified explicit witnesses 80 all 120 targets covered labelled cubes 1920 sec 0.096
+cubes_mono.tsv 264545 positive 65
+cubes_final.tsv 282677 positive 65
+coverage/cubes.tsv: OK
+coverage/cubes_mono.tsv: OK
+coverage/cubes_final.tsv: OK
+coverage/order.txt: OK
+stage	negative_labelled	positive_labelled	open_labelled	negative_orbits	positive_orbits	open_orbits
+initial	33765336456	133836198	460565714	1407929759	5594095	19249010
+mono	33830176316	133836198	395725854	1410640612	5594095	16538157
+final	33863651778	133836198	362250392	1412038907	5594095	15139862
+independent_full_count	PASS
+bounded_open_labelled	128019568	bounded_open_orbits	5351985	unbounded_open_orbits	9787877

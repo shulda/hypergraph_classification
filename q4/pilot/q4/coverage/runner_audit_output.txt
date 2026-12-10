@@ -1,0 +1,4 @@
+verified negative records 3 merged cubes 282737
+0	0	0	PASS
+1	0	0	PASS
+PASS: independently verified coverage of 2 completed shards

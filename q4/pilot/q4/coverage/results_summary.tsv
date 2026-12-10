@@ -1,0 +1,6 @@
+stage	negative_labelled	positive_labelled	open_labelled	negative_orbits	positive_orbits	open_orbits
+initial	33765336456	133836198	460565714	1407929759	5594095	19249010
+mono	33830176316	133836198	395725854	1410640612	5594095	16538157
+final	33863651778	133836198	362250392	1412038907	5594095	15139862
+independent_full_count	PASS
+bounded_open_labelled	128019568	bounded_open_orbits	5351985	unbounded_open_orbits	9787877

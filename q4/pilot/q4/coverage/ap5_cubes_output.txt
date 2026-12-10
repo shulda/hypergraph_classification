@@ -1,0 +1,5 @@
+diagram orbits 88
+step 0 H total 0 max 0 elapsed 0.009
+step 20 H total 2359 max 1370 elapsed 0.663
+step 40 H total 3561 max 1370 elapsed 0.839
+step 60 H total 4666 max 1370 elapsed 0.89

@@ -1,0 +1,1 @@
+PASS {'baseline': 6923, 'adaptive': 679} distinct learned labelled cubes 16212 all baseline negatives covered; survivor lists equal sec 3.016
