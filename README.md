@@ -9,3 +9,6 @@ Main: finish q=3, with checkable negative witnesses and mathematical positive ce
 The repository will hold source, reproducible small runs, certificates and the authoritative worklog. GitHub Actions are reserved for ordinary CI and occasional bounded build/test jobs; not a substitute for a research compute server. Larger jobs require a separately agreed compute budget. No recurring or large workflow is enabled.
 
 See WORKLOG.md for the research state as it is developed.
+
+## Current result (2026-12-10)
+The three-colour classification is complete by an independently audited certificate census: 272 SAP and 5456 non-AP orbits. See [the theorem](notes/q3_theorem.md). Run `bash reproduce-complete.sh output` to reproduce every certificate and the full classification table. The main research branch is now q=4; q=5 remains symbolic. Historical intermediate tables are retained for audit.

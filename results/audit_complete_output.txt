@@ -1,0 +1,5 @@
+Verified negative certificates: {'forest': 10, 'mono': 24, 'two-block': 7} total 41
+Verified parity SAP certificates: [5293, 5805, 21677, 21867]
+OPEN: [4153, 5292, 5772, 5804, 8126, 14067, 14270]
+Certificate coverage: {'C5_lift': 1, 'Ramsey_rectangle': 395, 'bounded_sat_witnesses.jsonl': 10, 'constant': 268, 'parity_certificate': 4, 'q3_bounded_witnesses.tsv': 742, 'q3_witnesses.tsv': 4260, 'sparse_certificate': 41, 'targeted_sat_witnesses.jsonl': 7}
+Orbits: 5728 bounded: 752 SAP: 272 NON_AP: 5456

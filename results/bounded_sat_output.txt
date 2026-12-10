@@ -1,0 +1,12 @@
+5118 6 None sat 0.065
+6654 6 None sat 0.017
+7038 6 None sat 0.025
+7102 6 None sat 0.013
+7134 6 None sat 0.013
+7150 6 None sat 0.035
+7166 6 None sat 0.013
+11262 6 None sat 0.013
+15102 6 None sat 0.256
+15358 6 None unsat 0.01
+15358 7 None unsat 0.036
+15358 8 None sat 0.142
