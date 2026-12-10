@@ -1,0 +1,4 @@
+initial cubes 44538 all cubes 191214 exact conditions 1908 positive cubes 36 formula chars 24075324
+initialization 4.32
+solver unknown
+end {} time 5.63 cubes 191214 exact images 1908

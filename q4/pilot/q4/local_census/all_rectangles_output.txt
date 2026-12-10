@@ -1,0 +1,2 @@
+exclude 36 family cubes; formula chars 506085
+unsat 0.379

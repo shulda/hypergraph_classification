@@ -1,0 +1,2 @@
+strategies 6 free bits {4: 2, 7: 4} raw submasks upper bound 544
+elapsed 0.45264346100157127

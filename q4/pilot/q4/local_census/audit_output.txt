@@ -1,0 +1,2 @@
+PASS: all 6 strategies, 544 labelled masks, 138 nonconstant nonparity orbits (10 + 128).
+Orbit sizes: {12: 4, 24: 134}

@@ -1,0 +1,3 @@
+strategies 6 free bits {4: 2, 7: 4} raw submasks upper bound 544
+elapsed 0.4366256049997901
+tested 544 labelled fixed palette 544 orbits 138 elapsed 0.4792904820005788

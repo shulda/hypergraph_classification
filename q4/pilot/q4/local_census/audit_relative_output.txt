@@ -1,0 +1,1 @@
+PASS: 138 relative completion bounds (128 asymmetric, 10 symmetric); sharp locally legal 5-vertex homomorphism obstruction in every case.

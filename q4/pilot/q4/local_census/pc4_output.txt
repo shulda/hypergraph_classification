@@ -1,0 +1,2 @@
+minimal row-Helly obstructions 23
+unsat 3.167

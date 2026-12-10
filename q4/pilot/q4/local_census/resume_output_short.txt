@@ -1,0 +1,6 @@
+initial cubes 44538 all cubes 63942 exact conditions 1908 positive cubes 36 formula chars 10621674
+initialization 2.744
+step 1 {'AP6': 1} exact images 1932 time 3.89
+step 51 {'AP6': 16, 'forest': 6, 'SAT': 26, 'mono': 3} exact images 3108 time 8.78
+step 101 {'AP6': 22, 'forest': 10, 'SAT': 63, 'mono': 6} exact images 4308 time 17.57
+end {'AP6': 22, 'forest': 10, 'SAT': 80, 'mono': 7} time 22.22 cubes 66786 exact images 4716
