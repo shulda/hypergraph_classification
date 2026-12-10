@@ -1,0 +1,19 @@
+coverage/next/cubes_wave_sat.tsv: OK
+verified 5000 elapsed 2.866
+PASS {'AP6': 5325, 'AP5': 1} total 5326 old cubes 735137 new cubes 859649 new distinct images 124512 elapsed 6.294
+corpus hash e0b2e5f9f9a5a8a90e4bcb9665081fcc43f3167e2d453a7336350b8a0604cf1b witness hash 4e081b6ab0a234b9eeb24c4b60165434906684f245d8b5de0fa863a991f3d364
+PASS {('REUSE', 5): 1933, ('REUSE', 6): 75, ('REUSE', 8): 2, ('SAT_REUSE', 5): 1550, ('SAT_REUSE', 6): 12, ('HARD_SAT', 6): 1, ('PAR_SAT', 8): 7} rows 3580 distinct masks 3580 old cubes 859649 new total 945545 delta 85896 seconds 6.015
+sha256 e88b83fb88891af2898636850b36c4ddddb4dabfa1b5e2685219299c3d42063e
+cubes_ap6.tsv: OK
+cubes_final.tsv: OK
+ap6_witnesses.jsonl: OK
+PASS complete shards 25
+input=79731 residual=77397
+input=48427 residual=30586
+PASS independent pool comparison
+category	labelled	orbits
+negative	34113245186	1422464652
+positive	133836198	5594095
+open	112656984	4714117
+bounded_open	43949795	1839544
+unbounded_open	68707189	2874573
