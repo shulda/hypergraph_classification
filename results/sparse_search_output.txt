@@ -1,0 +1,4 @@
+forest: 34 certificates (24 constant g, 10 nonconstant g); completed within 15s.
+parity: 7 further certificates; completed within 10s.
+asymmetric: 0 further certificates for 7 remaining masks; completed within 10s.
+Each output row was flushed; independent certificate audit recorded separately.
