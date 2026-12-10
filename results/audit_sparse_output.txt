@@ -1,0 +1,3 @@
+Verified negative certificates: {'forest': 10, 'mono': 24, 'two-block': 7} total 41
+Verified parity SAP certificates: [5293, 5805, 21677, 21867]
+OPEN: [4153, 5292, 5772, 5804, 8126, 14067, 14270]
