@@ -1,0 +1,1 @@
+PASS: mask 1097867007, local SAP certificate, all single-vertex and single-fact deletions for path lengths 1..10.
