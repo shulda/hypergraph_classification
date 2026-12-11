@@ -1,0 +1,97 @@
+pool.bin: OK
+templates tried 784 distinct nontrivial labelled rules 532 by representative kind {'pair': 28, 'mono': 216, 'ordered': 288}
+worker 1 DONE removed 71409 bounded 0
+worker 0 DONE removed 49258 bounded 0
+worker 2 DONE removed 113159 bounded 0
+worker 3 DONE removed 108613 bounded 0
+pool 967916 rules 532 removed 342439 bounded_removed 0 remaining 625477 elapsed 0.0253076
+PASS: all 532 local block certificates and 342439 unrestricted removal reasons
+remaining 625477 unbounded 214482 bounded 410995
+sha256 5ef3e42bd3e9b9dc37de7a5443eeaccc0ed3bc5b6080a5d625558eedb498b4f2
+canonical templates 369 nontrivial 305 labelled distinct rules 6304 maxterms 56
+worker 0 rules 2048 removed 17110 elapsed 0.0253276
+worker 2 rules 2048 removed 51186 elapsed 0.0266871
+worker 1 rules 2048 removed 36366 elapsed 0.0286659
+worker 2 rules 4096 removed 52463 elapsed 0.0374304
+worker 3 rules 2048 removed 73145 elapsed 0.0380405
+worker 0 rules 4096 removed 17326 elapsed 0.0385395
+worker 1 rules 4096 removed 36755 elapsed 0.0431715
+worker 2 rules 6144 removed 52505 elapsed 0.0461569
+worker 2 DONE removed 52505 bounded 0
+worker 0 rules 6144 removed 17329 elapsed 0.0514583
+worker 0 DONE removed 17329 bounded 0
+worker 1 rules 6144 removed 36757 elapsed 0.0549843
+worker 1 DONE removed 36757 bounded 0
+worker 3 rules 4096 removed 75169 elapsed 0.0569525
+worker 3 rules 6144 removed 75244 elapsed 0.0708566
+worker 3 DONE removed 75244 bounded 0
+pool 625477 rules 6304 removed 181835 bounded_removed 0 remaining 443642 elapsed 0.0749816
+PASS: all 6304 four-part local/assignment rules and 181835 removal reasons
+remaining 443642 unbounded 32647 bounded 410995
+sha256 6c43bb37cf194b589615135f1849610d29c36cf9cf5089833a31bc7038a850da
+source 0 n 10 removed 7 total tests 21 nodes 323
+source 1 n 12 removed 49 total tests 148 nodes 12077
+source 2 n 10 removed 17 total tests 232 nodes 13545
+source 3 n 10 removed 5 total tests 309 nodes 14611
+source 4 n 10 removed 5 total tests 445 nodes 17123
+source 5 n 10 removed 0 total tests 463 nodes 17333
+source 6 n 12 removed 7 total tests 508 nodes 18646
+source 7 n 10 removed 986 total tests 30912 nodes 432147
+source 8 n 12 removed 6 total tests 30961 nodes 433090
+source 9 n 10 removed 4 total tests 31011 nodes 433939
+source 10 n 10 removed 20 total tests 31082 nodes 435457
+source 11 n 10 removed 3 total tests 31153 nodes 436595
+sources 12 tests 31153 nodes 436595 removed 1109
+PASS: all 12 sources and 1109 unrestricted reasons, nodes 352404
+remaining 442533 unbounded 32485 bounded 410048 sha256 bb26d628b58dd7b08133bed436943c8d819134d0d381bbc69711fba2dbc35fff
+patterns 100 removed 6 alive 32479 sec 0.0165056
+patterns 200 removed 7 alive 32478 sec 0.0385182
+patterns 300 removed 83 alive 32402 sec 0.0654932
+patterns 400 removed 102 alive 32383 sec 0.0901977
+patterns 500 removed 230 alive 32255 sec 0.117707
+patterns 600 removed 243 alive 32242 sec 0.145287
+patterns 700 removed 339 alive 32146 sec 0.173528
+patterns 800 removed 339 alive 32146 sec 0.228358
+patterns 900 removed 342 alive 32143 sec 0.241653
+patterns 1000 removed 375 alive 32110 sec 0.267464
+patterns 1100 removed 407 alive 32078 sec 0.294334
+patterns 1200 removed 435 alive 32050 sec 0.317503
+patterns 1300 removed 454 alive 32031 sec 0.341397
+patterns 1400 removed 456 alive 32029 sec 0.365228
+patterns 1500 removed 506 alive 31979 sec 0.383127
+patterns 1600 removed 549 alive 31936 sec 0.406195
+patterns 1700 removed 573 alive 31912 sec 0.431423
+patterns 1800 removed 578 alive 31907 sec 0.445717
+patterns 1826 nontrivial 1822 F terms 25036 M terms 68600 removed 578 open_unbounded 31907 completed 1 sec 0.448695
+PASS 578 nonmonochromatic reasons CacheInfo(hits=449, misses=129, maxsize=None, currsize=129)
+remaining 441955 unbounded 31907 bounded 410048 sha256 e7a22618a3c4f1d6c4caff59f99e748b52a08186e27ae216404d124570d9aca6
+sources 376 distinct labelled rules 9024 maxterms 637
+worker 3 rules 2048 removed 4799 elapsed 0.0970367
+worker 1 rules 2048 removed 7298 elapsed 0.100228
+worker 2 rules 2048 removed 6454 elapsed 0.134403
+worker 0 rules 2048 removed 8539 elapsed 0.136871
+worker 1 rules 4096 removed 9624 elapsed 0.142822
+worker 3 rules 4096 removed 6757 elapsed 0.154483
+worker 1 rules 6144 removed 11134 elapsed 0.175136
+worker 0 rules 4096 removed 11584 elapsed 0.178175
+worker 2 rules 4096 removed 8182 elapsed 0.192801
+worker 1 rules 8192 removed 11741 elapsed 0.192839
+worker 3 rules 6144 removed 8272 elapsed 0.194766
+worker 1 DONE removed 12057 bounded 12014
+worker 0 rules 6144 removed 12834 elapsed 0.208982
+worker 3 rules 8192 removed 8785 elapsed 0.22609
+worker 0 rules 8192 removed 14305 elapsed 0.230883
+worker 2 rules 6144 removed 9464 elapsed 0.23565
+worker 3 DONE removed 9015 bounded 7606
+worker 0 DONE removed 14900 bounded 13224
+worker 2 rules 8192 removed 10173 elapsed 0.263241
+worker 2 DONE removed 10571 bounded 7907
+pool 441955 rules 9024 removed 46543 bounded_removed 40751 remaining 395412 elapsed 0.275575
+PASS 376 sources 9024 rules 2461 used 46543 removed 395412 remaining 26115 unbounded 369297 bounded
+pool.bin: OK
+after_blocks.bin: OK
+after_checker.bin: OK
+after_deep.bin: OK
+after_nonmono.bin: OK
+final.bin: OK
+PASS: reproducible parity-free block and finite transfer census
