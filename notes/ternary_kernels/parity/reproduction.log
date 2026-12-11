@@ -1,0 +1,29 @@
+input.bin: OK
+{'unbounded': 637128, 'parity': 4469, 'pair': 4127, 'bridge': 145} remaining_parity 197 total_remaining 1087980
+ordered_bridge 5 of 197
+PASS {'pair': 4127, 'bridge': 145, 'nonmono': 1, 'finite_n8': 60, 'finite_n6': 96, 'finite_n5': 28, 'finite_n10': 9, 'finite_n12': 3} finite_search_nodes 8121 all parity targets 4469 remaining 1087783 unbounded 632659
+sources 184 distinct labelled rules 4404 maxterms 540
+worker 0 rules 2048 removed 16798 elapsed 0.0643503
+worker 1 rules 2048 removed 22042 elapsed 0.0714428
+worker 0 rules 4096 removed 28274 elapsed 0.0858594
+worker 3 rules 2048 removed 18373 elapsed 0.0869919
+worker 0 DONE removed 28731 bounded 13893
+worker 2 rules 2048 removed 22267 elapsed 0.0960241
+worker 1 rules 4096 removed 32699 elapsed 0.0979727
+worker 1 DONE removed 32770 bounded 14263
+worker 3 rules 4096 removed 25088 elapsed 0.126735
+worker 3 DONE removed 25413 bounded 6288
+worker 2 rules 4096 removed 32362 elapsed 0.132356
+worker 2 DONE removed 32953 bounded 9685
+pool 1087783 rules 4404 removed 119867 bounded_removed 44129 remaining 967916 elapsed 0.142484
+PASS 184 sources 4404 rules 1961 used 119867 removed 967916 remaining 556921 unbounded 410995 bounded
+shapes=45475 input_marked_orbits=1771 kernels_processed=1768 entries_processed=1771 calls=1769 fail=1520 leaves=249 kept=249 removed=1522 groups_kept=249 maxdepth=1 total_bad4_patterns=643721 masks_with_pass=186 fully_processed_masks=500 full_masks_with_pass=186 secs=0.438144
+PASS 1520 negative palette witnesses
+PASS 249 exhaustive leaves
+PASS 500 masks, 186 passing palette AP6
+result/remaining.bin: OK
+result/final.bin: OK
+rules.txt: OK
+reasons.bin: OK
+PASS
+EXIT=0
