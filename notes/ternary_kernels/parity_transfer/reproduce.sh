@@ -6,9 +6,10 @@ cd "$out"
 if [[ "$input" == *.gz ]]; then gzip -dc "$input" > pool.bin; else cp "$input" pool.bin; fi
 printf '896037adc5a92acabf2a653515e4d055a1667cc5f7dcc5a3a059ab7bca834a61  pool.bin\n' | sha256sum -c -
 tar -xzf "$root/certificates.tar.gz"
-# Prior immutable code reused (relative to new directory).
-g++ -O3 -std=c++17 -pthread "$root/../parity/filter_rules.cpp" -o filter
-g++ -O3 -std=c++17 "$root/../parity/compile_rules.cpp" -o compiler
+# Prior immutable code reused from the tracked wave-3 sources.
+old=$(cd "$root/../../../q4/pilot/q4/coverage/wave3" && pwd)
+g++ -O3 -std=c++17 -pthread "$old/filter_rules.cpp" -o filter
+g++ -O3 -std=c++17 "$old/compile_rules.cpp" -o compiler
 g++ -O3 -std=c++17 "$root/deep_filter.cpp" -o deep_filter
 g++ -O3 -std=c++17 "$root/nonmono_checker.cpp" -o nonmono_checker
 timeout 10s python3 "$root/blocks.py"

@@ -1,0 +1,551 @@
+Fresh staged replay, 2026-12-11. Historical source 35a0aa97. Raw captured logs follow.
+
+===== pilot.log =====
+q=2 unordered_pair_diagrams=66 tested=6 pre_SAP=5 AP6+previous=2 SAP6+previous=1 sec=0.000178554
+q=3 unordered_pair_diagrams=2451 tested=1983 pre_SAP=1683 AP6+previous=172 SAP6+previous=160 sec=0.0479256
+q=4 unordered_pair_diagrams=45475 tested=6820 pre_SAP=5999 AP6+previous=303 SAP6+previous=292 sec=0.632002
+q=5 unordered_pair_diagrams=493725 tested=6423 pre_SAP=5879 AP6+previous=160 SAP6+previous=152 sec=3.37763
+Decoded 303 sample witnesses, 1761 CEGAR witnesses, and one additional AP witness.
+Original sample masks matched: 303
+Verified: {'forest': 34, 'mono': 250, 'finite AP': 19} total 303
+input certificates 6820 distinct cube orbits 6246 lengths {7: 6, 8: 24, 9: 44, 10: 192, 11: 259, 12: 398, 13: 698, 14: 857, 15: 950, 16: 882, 17: 752, 18: 523, 19: 340, 20: 177, 21: 96, 22: 25, 23: 17, 24: 4, 25: 1, 26: 1} time 6.108
+learned.jsonl 6246 1.804
+cegar_500.jsonl 500 1.977
+cegar_453.jsonl 453 2.197
+cegar_808.jsonl 808 2.601
+all cubes and additional witness verified {'learned.jsonl': 6246, 'cegar_500.jsonl': 500, 'cegar_453.jsonl': 453, 'cegar_808.jsonl': 808, 'newpar': 1} 2.744
+{'mask': 1098456831, 'D': (0, 1), 'sets': [3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 1, 2, 3, 3, 2, 1]}
+
+===== coverage-audit.log =====
+PASS 1817 sparse patterns 116665 hitting sets 341508 distinct labelled cubes 74232 retained
+PASS {'baseline': 6923, 'adaptive': 679} distinct learned labelled cubes 16212 all baseline negatives covered; survivor lists equal sec 2.749
+PASS {('SAT', 5): 79, ('SAT', 6): 1} verified explicit witnesses 80 all 120 targets covered labelled cubes 1920 sec 0.108
+cubes_mono.tsv 264545 positive 65
+cubes_final.tsv 282677 positive 65
+coverage/cubes.tsv: OK
+coverage/cubes_mono.tsv: OK
+coverage/cubes_final.tsv: OK
+coverage/order.txt: OK
+
+===== wave1-audit.log =====
+verified 5000 elapsed 2.317
+verified 10000 elapsed 4.185
+verified 15000 elapsed 6.164
+PASS {'AP6': 19715, 'AP5': 57} total 19772 old cubes 282677 new cubes 729761 new distinct images 447084 elapsed 11.098
+corpus hash 5020638d897627d8fa624f907097047bede64500e9132662f1a8faf2766c2e73 witness hash 4063bdf8fdaabcfecc8e7ea6a61ef87368671a8ef607537968e5aac53267ac5b
+PASS {5: 218, 6: 6} verified SAT certificates 224 covered sample 230 total corpus 735137 elapsed 3.678
+corpus hash aaa1388095f3f8ea782d636519959e2adaaa8fc62916818cba912e3f2dd2ffd0
+cubes_wave.tsv: OK
+cubes_wave_sat.tsv: OK
+wave_witnesses.jsonl: OK
+
+===== wave2-audit.log =====
+verified 5000 elapsed 2.712
+PASS {'AP6': 5325, 'AP5': 1} total 5326 old cubes 735137 new cubes 859649 new distinct images 124512 elapsed 5.941
+corpus hash e0b2e5f9f9a5a8a90e4bcb9665081fcc43f3167e2d453a7336350b8a0604cf1b witness hash 4e081b6ab0a234b9eeb24c4b60165434906684f245d8b5de0fa863a991f3d364
+PASS {('REUSE', 5): 1933, ('REUSE', 6): 75, ('REUSE', 8): 2, ('SAT_REUSE', 5): 1550, ('SAT_REUSE', 6): 12, ('HARD_SAT', 6): 1, ('PAR_SAT', 8): 7} rows 3580 distinct masks 3580 old cubes 859649 new total 945545 delta 85896 seconds 6.831
+sha256 e88b83fb88891af2898636850b36c4ddddb4dabfa1b5e2685219299c3d42063e
+cubes_ap6.tsv: OK
+cubes_final.tsv: OK
+ap6_witnesses.jsonl: OK
+
+===== wave4.log =====
+input.bin: OK
+PASS canonical orbits 2908146 labelled mass 69491392 bounded orbits 1148868 bounded labelled mass 27442550 sec 0.127428
+source rows 94
+sources 94 distinct labelled rules 2256 maxterms 242
+PASS sources 0 94 cited rules 2256 distinct required images 2256 sec 0.599
+pool 2908146 rules 2256 removed 71747 bounded_removed 16025 remaining 2836399 elapsed 0.401268
+PASS pool 2908146 excluded 71747 bounded_excluded 16025 unbounded_excluded 55722 remaining 2836399 bounded_remaining 1132843 unbounded_remaining 1703556 used_rules 1051
+PASS canonical orbits 2836399 labelled mass 67777895 bounded orbits 1132843 bounded labelled mass 27059629 sec 0.129149
+source rows 791
+sources 791 distinct labelled rules 18966 maxterms 475
+PASS sources 0 791 cited rules 18966 distinct required images 18966 sec 4.165
+pool 2836399 rules 18966 removed 432379 bounded_removed 169110 remaining 2404020 elapsed 2.99679
+PASS pool 2836399 excluded 432379 bounded_excluded 169110 unbounded_excluded 263269 remaining 2404020 bounded_remaining 963733 unbounded_remaining 1440287 used_rules 8828
+PASS canonical orbits 2404020 labelled mass 57430945 bounded orbits 963733 bounded labelled mass 23014455 sec 0.164455
+source rows 1416
+sources 1416 distinct labelled rules 33942 maxterms 808
+PASS sources 0 1416 cited rules 33942 distinct required images 33942 sec 14.583
+pool 2404020 rules 33942 removed 1005703 bounded_removed 388432 remaining 1398317 elapsed 8.3066
+PASS pool 2404020 excluded 1005703 bounded_excluded 388432 unbounded_excluded 617271 remaining 1398317 bounded_remaining 575301 unbounded_remaining 823016 used_rules 15897
+PASS canonical orbits 1398317 labelled mass 33356272 bounded orbits 575301 bounded labelled mass 13717382 sec 0.0613921
+source rows 1076
+sources 1076 distinct labelled rules 25776 maxterms 617
+PASS sources 0 1076 cited rules 25776 distinct required images 25776 sec 8.466
+pool 1398317 rules 25776 removed 305477 bounded_removed 120139 remaining 1092840 elapsed 3.49886
+PASS pool 1398317 excluded 305477 bounded_excluded 120139 unbounded_excluded 185338 remaining 1092840 bounded_remaining 455162 unbounded_remaining 637678 used_rules 8810
+PASS canonical orbits 1092840 labelled mass 26047350 bounded orbits 455162 bounded labelled mass 10844555 sec 0.0533983
+input.bin: OK
+b1/remaining.bin: OK
+b2/remaining.bin: OK
+bmin/remaining.bin: OK
+b3all/remaining.bin: OK
+PASS wave4 reproduction
+
+===== palettes.log =====
+pool.bin: OK
+s=2 masks=637678 hit=22 marked=3826068 AP4_marked=3365449 AP4_masks=637671 AP4_marked_orbits=3350154 AP4_kernels=88188 AP4_maxgroup=2381 AP5_kernel_only_fail=83796 AP5_marked=496878 AP5_masks=364806 AP5_marked_orbits=493317 AP5_kernels=3104 AP5_maxgroup=2381 AP5_singletons=98 AP5_union_pass=3021
+s=3 masks=637678 hit=31 marked=2550712 AP4_marked=2546510 AP4_masks=637678 AP4_marked_orbits=2537509 AP4_kernels=1123672 AP4_maxgroup=16 AP5_kernel_only_fail=211835 AP5_marked=2253629 AP5_masks=637648 AP5_marked_orbits=2245128 AP5_kernels=907367 AP5_maxgroup=16 AP5_singletons=401392 AP5_union_pass=907314
+shapes=45475 input_marked_orbits=493317 kernels_processed=3104 entries_processed=493317 calls=6555 fail=6532 leaves=23 kept=61 removed=493256 groups_kept=2 maxdepth=10 total_bad4_patterns=6339190 masks_with_pass=61 fully_processed_masks=637678 full_masks_with_pass=61 secs=0.39886
+PASS 6532 negative envelope witnesses, 23 independently exhaustive leaf AP6 tests
+PASS direct AP4/AP5 flags (both palette sizes), AP6 witness/envelope coverage: 637678 masks; AP5 classes 364806/637648, AP6 two-palette classes 61
+PASS all five palette SAT witnesses, covering 61 survivors; witnesses 0 and 4 suffice.
+Unrestricted exact reuse: 120 labelled rules; 588 new non-AP orbits; 38 bounded; 550 unbounded
+Updated pool: 1092252 bounded 455124 unbounded 637128
+raw SHA256 d6715e5ed498d740aaae4087ccb912ea333d09401120a772166a2b9e50e261fc
+gzip SHA256 140df80159e52179d5316b445f89eff0b61d4a87b45968b62640eccc0d2dd248
+full2.flags.tsv: OK
+full2.kernels.tsv: OK
+full3.flags.tsv: OK
+full3.kernels.tsv: OK
+env_full.flags.tsv: OK
+env_full.fails.tsv: OK
+env_full.leaves.tsv: OK
+palette_sat_unrestricted_exclusions.tsv: OK
+remaining.bin: OK
+PASS palette-kernel census, audited witness coverage and unrestricted exclusions
+
+===== parity.log =====
+input.bin: OK
+{'unbounded': 637128, 'parity': 4469, 'pair': 4127, 'bridge': 145} remaining_parity 197 total_remaining 1087980
+ordered_bridge 5 of 197
+PASS {'pair': 4127, 'bridge': 145, 'nonmono': 1, 'finite_n8': 60, 'finite_n6': 96, 'finite_n5': 28, 'finite_n10': 9, 'finite_n12': 3} finite_search_nodes 8121 all parity targets 4469 remaining 1087783 unbounded 632659
+sources 184 distinct labelled rules 4404 maxterms 540
+worker 3 rules 2048 removed 18373 elapsed 0.125548
+worker 0 rules 2048 removed 16798 elapsed 0.127301
+worker 2 rules 2048 removed 22267 elapsed 0.132111
+worker 1 rules 2048 removed 22042 elapsed 0.167881
+worker 0 rules 4096 removed 28274 elapsed 0.172644
+worker 0 DONE removed 28731 bounded 13893
+worker 3 rules 4096 removed 25088 elapsed 0.180412
+worker 3 DONE removed 25413 bounded 6288
+worker 2 rules 4096 removed 32362 elapsed 0.188793
+worker 2 DONE removed 32953 bounded 9685
+worker 1 rules 4096 removed 32699 elapsed 0.20707
+worker 1 DONE removed 32770 bounded 14263
+pool 1087783 rules 4404 removed 119867 bounded_removed 44129 remaining 967916 elapsed 0.212291
+PASS 184 sources 4404 rules 1961 used 119867 removed 967916 remaining 556921 unbounded 410995 bounded
+shapes=45475 input_marked_orbits=1771 kernels_processed=1768 entries_processed=1771 calls=1769 fail=1520 leaves=249 kept=249 removed=1522 groups_kept=249 maxdepth=1 total_bad4_patterns=643721 masks_with_pass=186 fully_processed_masks=500 full_masks_with_pass=186 secs=0.391067
+PASS 1520 negative palette witnesses
+PASS 249 exhaustive leaves
+PASS 500 masks, 186 passing palette AP6
+result/remaining.bin: OK
+result/final.bin: OK
+rules.txt: OK
+reasons.bin: OK
+PASS
+
+===== transfer.log =====
+pool.bin: OK
+cc1plus: fatal error: /mnt/data/q4_consolidate/repo/notes/ternary_kernels/parity_transfer/../parity/filter_rules.cpp: No such file or directory
+compilation terminated.
+
+===== transfer-clean.log =====
+pool.bin: OK
+templates tried 784 distinct nontrivial labelled rules 532 by representative kind {'pair': 28, 'mono': 216, 'ordered': 288}
+worker 1 DONE removed 71409 bounded 0
+worker 3 DONE removed 108613 bounded 0
+worker 0 DONE removed 49258 bounded 0
+worker 2 DONE removed 113159 bounded 0
+pool 967916 rules 532 removed 342439 bounded_removed 0 remaining 625477 elapsed 0.0347668
+PASS: all 532 local block certificates and 342439 unrestricted removal reasons
+remaining 625477 unbounded 214482 bounded 410995
+sha256 5ef3e42bd3e9b9dc37de7a5443eeaccc0ed3bc5b6080a5d625558eedb498b4f2
+canonical templates 369 nontrivial 305 labelled distinct rules 6304 maxterms 56
+worker 0 rules 2048 removed 17110 elapsed 0.0216773
+worker 1 rules 2048 removed 36366 elapsed 0.0282165
+worker 0 rules 4096 removed 17326 elapsed 0.0319778
+worker 1 rules 4096 removed 36755 elapsed 0.0400265
+worker 0 rules 6144 removed 17329 elapsed 0.0410921
+worker 0 DONE removed 17329 bounded 0
+worker 1 rules 6144 removed 36757 elapsed 0.0498319
+worker 1 DONE removed 36757 bounded 0
+worker 2 rules 2048 removed 51186 elapsed 0.0564095
+worker 2 rules 4096 removed 52463 elapsed 0.0826285
+worker 3 rules 2048 removed 73145 elapsed 0.0827186
+worker 2 rules 6144 removed 52505 elapsed 0.102761
+worker 2 DONE removed 52505 bounded 0
+worker 3 rules 4096 removed 75169 elapsed 0.116738
+worker 3 rules 6144 removed 75244 elapsed 0.135638
+worker 3 DONE removed 75244 bounded 0
+pool 625477 rules 6304 removed 181835 bounded_removed 0 remaining 443642 elapsed 0.139469
+PASS: all 6304 four-part local/assignment rules and 181835 removal reasons
+remaining 443642 unbounded 32647 bounded 410995
+sha256 6c43bb37cf194b589615135f1849610d29c36cf9cf5089833a31bc7038a850da
+source 0 n 10 removed 7 total tests 21 nodes 323
+source 1 n 12 removed 49 total tests 148 nodes 12077
+source 2 n 10 removed 17 total tests 232 nodes 13545
+source 3 n 10 removed 5 total tests 309 nodes 14611
+source 4 n 10 removed 5 total tests 445 nodes 17123
+source 5 n 10 removed 0 total tests 463 nodes 17333
+source 6 n 12 removed 7 total tests 508 nodes 18646
+source 7 n 10 removed 986 total tests 30912 nodes 432147
+source 8 n 12 removed 6 total tests 30961 nodes 433090
+source 9 n 10 removed 4 total tests 31011 nodes 433939
+source 10 n 10 removed 20 total tests 31082 nodes 435457
+source 11 n 10 removed 3 total tests 31153 nodes 436595
+sources 12 tests 31153 nodes 436595 removed 1109
+PASS: all 12 sources and 1109 unrestricted reasons, nodes 352404
+remaining 442533 unbounded 32485 bounded 410048 sha256 bb26d628b58dd7b08133bed436943c8d819134d0d381bbc69711fba2dbc35fff
+patterns 100 removed 6 alive 32479 sec 0.0233335
+patterns 200 removed 7 alive 32478 sec 0.0524297
+patterns 300 removed 83 alive 32402 sec 0.0886157
+patterns 400 removed 102 alive 32383 sec 0.119977
+patterns 500 removed 230 alive 32255 sec 0.153356
+patterns 600 removed 243 alive 32242 sec 0.183858
+patterns 700 removed 339 alive 32146 sec 0.21582
+patterns 800 removed 339 alive 32146 sec 0.246255
+patterns 900 removed 342 alive 32143 sec 0.265638
+patterns 1000 removed 375 alive 32110 sec 0.296395
+patterns 1100 removed 407 alive 32078 sec 0.330954
+patterns 1200 removed 435 alive 32050 sec 0.361022
+patterns 1300 removed 454 alive 32031 sec 0.391778
+patterns 1400 removed 456 alive 32029 sec 0.418777
+patterns 1500 removed 506 alive 31979 sec 0.443147
+patterns 1600 removed 549 alive 31936 sec 0.474362
+patterns 1700 removed 573 alive 31912 sec 0.50433
+patterns 1800 removed 578 alive 31907 sec 0.522381
+patterns 1826 nontrivial 1822 F terms 25036 M terms 68600 removed 578 open_unbounded 31907 completed 1 sec 0.526113
+PASS 578 nonmonochromatic reasons CacheInfo(hits=449, misses=129, maxsize=None, currsize=129)
+remaining 441955 unbounded 31907 bounded 410048 sha256 e7a22618a3c4f1d6c4caff59f99e748b52a08186e27ae216404d124570d9aca6
+sources 376 distinct labelled rules 9024 maxterms 637
+worker 3 rules 2048 removed 4799 elapsed 0.189744
+worker 2 rules 2048 removed 6454 elapsed 0.231977
+worker 1 rules 2048 removed 7298 elapsed 0.238787
+worker 0 rules 2048 removed 8539 elapsed 0.277675
+worker 3 rules 4096 removed 6757 elapsed 0.29922
+worker 1 rules 4096 removed 9624 elapsed 0.340134
+worker 2 rules 4096 removed 8182 elapsed 0.346407
+worker 3 rules 6144 removed 8272 elapsed 0.370954
+worker 0 rules 4096 removed 11584 elapsed 0.373866
+worker 1 rules 6144 removed 11134 elapsed 0.408219
+worker 3 rules 8192 removed 8785 elapsed 0.41937
+worker 2 rules 6144 removed 9464 elapsed 0.419578
+worker 3 DONE removed 9015 bounded 7606
+worker 0 rules 6144 removed 12834 elapsed 0.43963
+worker 1 rules 8192 removed 11741 elapsed 0.441567
+worker 1 DONE removed 12057 bounded 12014
+worker 2 rules 8192 removed 10173 elapsed 0.455619
+worker 2 DONE removed 10571 bounded 7907
+worker 0 rules 8192 removed 14305 elapsed 0.465105
+worker 0 DONE removed 14900 bounded 13224
+pool 441955 rules 9024 removed 46543 bounded_removed 40751 remaining 395412 elapsed 0.475929
+PASS 376 sources 9024 rules 2461 used 46543 removed 395412 remaining 26115 unbounded 369297 bounded
+pool.bin: OK
+after_blocks.bin: OK
+after_checker.bin: OK
+after_deep.bin: OK
+after_nonmono.bin: OK
+final.bin: OK
+PASS: reproducible parity-free block and finite transfer census
+
+===== endgame.log =====
+pool.bin: OK
+processed 26115 removed 6872 templates 141976 pairs 323912 max_templates 78 elapsed 0.117048
+PASS 6872 block witnesses; remaining 388540 unbounded 19243 sha256 0232f75a082d68de48c7301a960bc35b4e62fedcab08ae7ccbf2e760b9e4dddb
+processed 19243 removed 7674 templates 107195 pairs 651109 max_templates 362 elapsed 0.388828
+PASS 7674 block witnesses; remaining 380866 unbounded 11569 sha256 49d063c027685e20c1e64aa671cc5c1f1d3e399691a6423a169e8fce50c5690b
+processed 11569 removed 1777 templates 51770 pairs 241841 max_templates 126 elapsed 0.246768
+PASS 1777 block witnesses; remaining 379089 unbounded 9792 sha256 425caa0e90887ac482caea15581a378b8396d0ee1e10e563727574567190593b
+sources 1511 distinct labelled rules 35844 maxterms 720
+worker 3 rules 2048 removed 3879 elapsed 0.189776
+worker 1 rules 2048 removed 13815 elapsed 0.251845
+worker 2 rules 2048 removed 8183 elapsed 0.263176
+worker 0 rules 2048 removed 17844 elapsed 0.28211
+worker 3 rules 4096 removed 5697 elapsed 0.361183
+worker 1 rules 4096 removed 16780 elapsed 0.419521
+worker 0 rules 4096 removed 21436 elapsed 0.461986
+worker 2 rules 4096 removed 11340 elapsed 0.473361
+worker 3 rules 6144 removed 7270 elapsed 0.518918
+worker 1 rules 6144 removed 19534 elapsed 0.570385
+worker 0 rules 6144 removed 24233 elapsed 0.603815
+worker 2 rules 6144 removed 13341 elapsed 0.641863
+worker 3 rules 8192 removed 7871 elapsed 0.659843
+worker 1 rules 8192 removed 21378 elapsed 0.721539
+worker 3 rules 10240 removed 8469 elapsed 0.767108
+worker 0 rules 8192 removed 26612 elapsed 0.780396
+worker 2 rules 8192 removed 14750 elapsed 0.821094
+worker 3 rules 12288 removed 9088 elapsed 0.847844
+worker 1 rules 10240 removed 24081 elapsed 0.879851
+worker 1 rules 12288 removed 24224 elapsed 0.894088
+worker 0 rules 10240 removed 29064 elapsed 0.922867
+worker 0 rules 12288 removed 29128 elapsed 0.933377
+worker 2 rules 10240 removed 15690 elapsed 0.950756
+worker 3 rules 14336 removed 9523 elapsed 0.971793
+worker 1 rules 14336 removed 24990 elapsed 1.0184
+worker 2 rules 12288 removed 16329 elapsed 1.02888
+worker 3 rules 16384 removed 9786 elapsed 1.04454
+worker 0 rules 14336 removed 30072 elapsed 1.07363
+worker 1 rules 16384 removed 25692 elapsed 1.12434
+worker 3 rules 18432 removed 10274 elapsed 1.12615
+worker 1 rules 18432 removed 25731 elapsed 1.13862
+worker 0 rules 16384 removed 30525 elapsed 1.16044
+worker 0 rules 18432 removed 30526 elapsed 1.17069
+worker 2 rules 14336 removed 17174 elapsed 1.18293
+worker 3 rules 20480 removed 10431 elapsed 1.20035
+worker 1 rules 20480 removed 26015 elapsed 1.20822
+worker 0 rules 20480 removed 31149 elapsed 1.24913
+worker 3 rules 22528 removed 10570 elapsed 1.26296
+worker 2 rules 16384 removed 17501 elapsed 1.26321
+worker 1 rules 22528 removed 26370 elapsed 1.28763
+worker 1 rules 24576 removed 26370 elapsed 1.29619
+worker 0 rules 22528 removed 31477 elapsed 1.31151
+worker 0 rules 24576 removed 31477 elapsed 1.32054
+worker 3 rules 24576 removed 10804 elapsed 1.3217
+worker 2 rules 18432 removed 17846 elapsed 1.33642
+worker 1 rules 26624 removed 26429 elapsed 1.35287
+worker 3 rules 26624 removed 10832 elapsed 1.37723
+worker 0 rules 26624 removed 31634 elapsed 1.3837
+worker 1 rules 28672 removed 26525 elapsed 1.38567
+worker 0 rules 28672 removed 31673 elapsed 1.40219
+worker 1 rules 30720 removed 26614 elapsed 1.42301
+worker 2 rules 20480 removed 18109 elapsed 1.43046
+worker 3 rules 28672 removed 10915 elapsed 1.43361
+worker 0 rules 30720 removed 31751 elapsed 1.43694
+worker 1 rules 32768 removed 26617 elapsed 1.44626
+worker 0 rules 32768 removed 31753 elapsed 1.45773
+worker 1 rules 34816 removed 27175 elapsed 1.46565
+worker 3 rules 30720 removed 10942 elapsed 1.47217
+worker 1 DONE removed 27305 bounded 27291
+worker 0 rules 34816 removed 32736 elapsed 1.47509
+worker 0 DONE removed 33006 bounded 30823
+worker 2 rules 22528 removed 18340 elapsed 1.49584
+worker 3 rules 32768 removed 11009 elapsed 1.51265
+worker 3 rules 34816 removed 11118 elapsed 1.54236
+worker 2 rules 24576 removed 18490 elapsed 1.54814
+worker 3 DONE removed 11137 bounded 10930
+worker 2 rules 26624 removed 18558 elapsed 1.59737
+worker 2 rules 28672 removed 18613 elapsed 1.62785
+worker 2 rules 30720 removed 18733 elapsed 1.65598
+worker 2 rules 32768 removed 18803 elapsed 1.68501
+worker 2 rules 34816 removed 19317 elapsed 1.7064
+worker 2 DONE removed 19468 bounded 16787
+pool 379089 rules 35844 removed 90916 bounded_removed 85831 remaining 288173 elapsed 1.71593
+PASS 1511 sources 35844 rules 5625 used 90916 removed 288173 remaining 4707 unbounded 283466 bounded
+sources 2289 distinct labelled rules 54516 maxterms 708
+worker 3 rules 2048 removed 1964 elapsed 0.109854
+worker 0 rules 2048 removed 5276 elapsed 0.165653
+worker 3 rules 4096 removed 3082 elapsed 0.185855
+worker 2 rules 2048 removed 3579 elapsed 0.229381
+worker 0 rules 4096 removed 6502 elapsed 0.23877
+worker 1 rules 2048 removed 4620 elapsed 0.245929
+worker 3 rules 6144 removed 3470 elapsed 0.250239
+worker 3 rules 8192 removed 3964 elapsed 0.300929
+worker 0 rules 6144 removed 8784 elapsed 0.331787
+worker 0 rules 8192 removed 9087 elapsed 0.347012
+worker 2 rules 4096 removed 4727 elapsed 0.357885
+worker 1 rules 4096 removed 6513 elapsed 0.365616
+worker 3 rules 10240 removed 4426 elapsed 0.377187
+worker 3 rules 12288 removed 4686 elapsed 0.430129
+worker 0 rules 10240 removed 9810 elapsed 0.443267
+worker 3 rules 14336 removed 5028 elapsed 0.483544
+worker 2 rules 6144 removed 5618 elapsed 0.490033
+worker 3 rules 16384 removed 5272 elapsed 0.510906
+worker 1 rules 6144 removed 8911 elapsed 0.514253
+worker 0 rules 12288 removed 10896 elapsed 0.527023
+worker 0 rules 14336 removed 11144 elapsed 0.547828
+worker 1 rules 8192 removed 9444 elapsed 0.551509
+worker 2 rules 8192 removed 6002 elapsed 0.55942
+worker 0 rules 16384 removed 11176 elapsed 0.561633
+worker 3 rules 18432 removed 5489 elapsed 0.579386
+worker 3 rules 20480 removed 5632 elapsed 0.623936
+worker 0 rules 18432 removed 11773 elapsed 0.647287
+worker 3 rules 22528 removed 5768 elapsed 0.669751
+worker 1 rules 10240 removed 10427 elapsed 0.698218
+worker 2 rules 10240 removed 6827 elapsed 0.708237
+worker 3 rules 24576 removed 6076 elapsed 0.720941
+worker 0 rules 20480 removed 12641 elapsed 0.723576
+worker 3 rules 26624 removed 6091 elapsed 0.730607
+worker 0 rules 22528 removed 12947 elapsed 0.748849
+worker 0 rules 24576 removed 12947 elapsed 0.752614
+worker 0 rules 26624 removed 12957 elapsed 0.760126
+worker 3 rules 28672 removed 6218 elapsed 0.778732
+worker 3 rules 30720 removed 6319 elapsed 0.812906
+worker 2 rules 12288 removed 7445 elapsed 0.816251
+worker 0 rules 28672 removed 13260 elapsed 0.820858
+worker 1 rules 12288 removed 11301 elapsed 0.8242
+worker 3 rules 32768 removed 6406 elapsed 0.850248
+worker 0 rules 30720 removed 13479 elapsed 0.853691
+worker 0 rules 32768 removed 13501 elapsed 0.862169
+worker 3 rules 34816 removed 6455 elapsed 0.862924
+worker 0 rules 34816 removed 13501 elapsed 0.866144
+worker 1 rules 14336 removed 11652 elapsed 0.884545
+worker 3 rules 36864 removed 6479 elapsed 0.899682
+worker 2 rules 14336 removed 7974 elapsed 0.902895
+worker 1 rules 16384 removed 11677 elapsed 0.908724
+worker 0 rules 36864 removed 13701 elapsed 0.913635
+worker 0 rules 38912 removed 13727 elapsed 0.927308
+worker 0 rules 40960 removed 13727 elapsed 0.930896
+worker 2 rules 16384 removed 8047 elapsed 0.931351
+worker 3 rules 38912 removed 6547 elapsed 0.931724
+worker 3 rules 40960 removed 6634 elapsed 0.953371
+worker 0 rules 43008 removed 13855 elapsed 0.95572
+worker 0 rules 45056 removed 13865 elapsed 0.963369
+worker 3 rules 43008 removed 6679 elapsed 0.975688
+worker 0 rules 47104 removed 13880 elapsed 0.977947
+worker 0 rules 49152 removed 13880 elapsed 0.985522
+worker 0 rules 51200 removed 16297 elapsed 0.997394
+worker 3 rules 45056 removed 6692 elapsed 0.999678
+worker 0 rules 53248 removed 16597 elapsed 1.00474
+worker 0 DONE removed 16673 bounded 15791
+worker 3 rules 47104 removed 6747 elapsed 1.02054
+worker 3 rules 49152 removed 6775 elapsed 1.03715
+worker 1 rules 18432 removed 12192 elapsed 1.04053
+worker 3 rules 51200 removed 7194 elapsed 1.05283
+worker 3 rules 53248 removed 7224 elapsed 1.06444
+worker 2 rules 18432 removed 8416 elapsed 1.06856
+worker 3 DONE removed 7263 bounded 7121
+worker 1 rules 20480 removed 12736 elapsed 1.13158
+worker 2 rules 20480 removed 8727 elapsed 1.15213
+worker 2 rules 22528 removed 8873 elapsed 1.17866
+worker 1 rules 22528 removed 13520 elapsed 1.18618
+worker 1 rules 24576 removed 13572 elapsed 1.19344
+worker 1 rules 26624 removed 13589 elapsed 1.203
+worker 2 rules 24576 removed 9212 elapsed 1.23221
+worker 2 rules 26624 removed 9215 elapsed 1.23979
+worker 1 rules 28672 removed 13803 elapsed 1.26715
+worker 2 rules 28672 removed 9457 elapsed 1.29917
+worker 1 rules 30720 removed 14081 elapsed 1.31583
+worker 2 rules 30720 removed 9602 elapsed 1.32613
+worker 1 rules 32768 removed 14132 elapsed 1.33151
+worker 1 rules 34816 removed 14132 elapsed 1.33586
+worker 2 rules 32768 removed 9719 elapsed 1.36498
+worker 2 rules 34816 removed 9723 elapsed 1.37059
+worker 1 rules 36864 removed 14202 elapsed 1.38279
+worker 1 rules 38912 removed 14262 elapsed 1.41339
+worker 2 rules 36864 removed 9812 elapsed 1.41524
+worker 1 rules 40960 removed 14262 elapsed 1.41759
+worker 2 rules 38912 removed 9899 elapsed 1.43903
+worker 1 rules 43008 removed 14329 elapsed 1.44601
+worker 2 rules 40960 removed 10041 elapsed 1.45273
+worker 1 rules 45056 removed 14498 elapsed 1.46114
+worker 2 rules 43008 removed 10091 elapsed 1.47816
+worker 1 rules 47104 removed 14517 elapsed 1.48234
+worker 1 rules 49152 removed 14525 elapsed 1.49235
+worker 2 rules 45056 removed 10136 elapsed 1.4943
+worker 1 rules 51200 removed 16080 elapsed 1.50792
+worker 2 rules 47104 removed 10163 elapsed 1.51345
+worker 1 rules 53248 removed 16444 elapsed 1.51833
+worker 1 DONE removed 16595 bounded 14998
+worker 2 rules 49152 removed 10181 elapsed 1.52653
+worker 2 rules 51200 removed 10798 elapsed 1.54136
+worker 2 rules 53248 removed 10918 elapsed 1.55101
+worker 2 DONE removed 11111 bounded 10999
+pool 288173 rules 54516 removed 51642 bounded_removed 48909 remaining 236531 elapsed 1.55616
+PASS 2289 sources 54516 rules 5729 used 51642 removed 236531 remaining 1974 unbounded 234557 bounded
+sources 914 distinct labelled rules 21732 maxterms 632
+worker 1 rules 2048 removed 2225 elapsed 0.128878
+worker 3 rules 2048 removed 609 elapsed 0.12977
+worker 0 rules 2048 removed 2386 elapsed 0.143652
+worker 2 rules 2048 removed 1060 elapsed 0.161782
+worker 1 rules 4096 removed 2854 elapsed 0.206691
+worker 3 rules 4096 removed 872 elapsed 0.215157
+worker 0 rules 4096 removed 3193 elapsed 0.22672
+worker 1 rules 6144 removed 3175 elapsed 0.252979
+worker 2 rules 4096 removed 1431 elapsed 0.261094
+worker 0 rules 6144 removed 3572 elapsed 0.266969
+worker 3 rules 6144 removed 1009 elapsed 0.274242
+worker 1 rules 8192 removed 3696 elapsed 0.320125
+worker 2 rules 6144 removed 1768 elapsed 0.323805
+worker 0 rules 8192 removed 3875 elapsed 0.327305
+worker 3 rules 8192 removed 1315 elapsed 0.337469
+worker 0 rules 10240 removed 3924 elapsed 0.356695
+worker 1 rules 10240 removed 3781 elapsed 0.367749
+worker 0 rules 12288 removed 4006 elapsed 0.377899
+worker 3 rules 10240 removed 1434 elapsed 0.37989
+worker 2 rules 8192 removed 2113 elapsed 0.394222
+worker 0 rules 14336 removed 4105 elapsed 0.410166
+worker 3 rules 12288 removed 1536 elapsed 0.422295
+worker 0 rules 16384 removed 4172 elapsed 0.425753
+worker 0 rules 18432 removed 4997 elapsed 0.436828
+worker 2 rules 10240 removed 2270 elapsed 0.439499
+worker 0 rules 20480 removed 6119 elapsed 0.445166
+worker 1 rules 12288 removed 3922 elapsed 0.446662
+worker 0 DONE removed 6216 bounded 5991
+worker 3 rules 14336 removed 1567 elapsed 0.458799
+worker 2 rules 12288 removed 2367 elapsed 0.474508
+worker 1 rules 14336 removed 3995 elapsed 0.487716
+worker 3 rules 16384 removed 1602 elapsed 0.489367
+worker 1 rules 16384 removed 4032 elapsed 0.504225
+worker 2 rules 14336 removed 2421 elapsed 0.509901
+worker 3 rules 18432 removed 1842 elapsed 0.513069
+worker 1 rules 18432 removed 4696 elapsed 0.515891
+worker 3 rules 20480 removed 1973 elapsed 0.530564
+worker 1 rules 20480 removed 5558 elapsed 0.53114
+worker 1 DONE removed 5668 bounded 5244
+worker 3 DONE removed 1980 bounded 1929
+worker 2 rules 16384 removed 2435 elapsed 0.540216
+worker 2 rules 18432 removed 2995 elapsed 0.554993
+worker 2 rules 20480 removed 3295 elapsed 0.567537
+worker 2 DONE removed 3320 bounded 3259
+pool 236531 rules 21732 removed 17184 bounded_removed 16423 remaining 219347 elapsed 0.57331
+PASS 914 sources 21732 rules 2293 used 17184 removed 219347 remaining 1213 unbounded 218134 bounded
+
+===== finish.log =====
+input.bin: OK
+PASS 423 packet certs 1500 distinct rules 460 removed 218887 remaining 753 unbounded 218134 bounded
+sources 757 distinct labelled rules 17988 maxterms 686
+pool 218887 rules 17988 removed 13806 bounded_removed 13355 remaining 205081 elapsed 0.476942
+PASS 757 sources 17988 rules 1810 used 13806 removed 205081 remaining 302 unbounded 204779 bounded
+sources 916 distinct labelled rules 21828 maxterms 617
+pool 205081 rules 21828 removed 8693 bounded_removed 8398 remaining 196388 elapsed 0.407816
+PASS 916 sources 21828 rules 1624 used 8693 removed 196388 remaining 7 unbounded 196381 bounded
+sources 7 distinct labelled rules 144 maxterms 9
+pool 196388 rules 144 removed 8 bounded_removed 1 remaining 196380 elapsed 0.00650112
+PASS 7 sources 144 rules 7 used 8 removed 196380 remaining 0 unbounded 196380 bounded
+input.bin: OK
+after-packets.bin: OK
+after-finite1.bin: OK
+after-finite2.bin: OK
+final.bin: OK
+PASS: no unbounded residual mask; 196380 bounded open.
+
+===== catalogue-audit.log =====
+PASS exact 65 initial positive cubes; disjoint mechanism orbits {'constant': 5593616, 'parity1+3': 268, 'parity2+2': 72, 'parity_rank2': 1, 'rectangle_A': 10, 'rectangle_B': 128} labelled positive masks 133836198
+PASS regenerated checkpoint: all remaining masks bounded; no unbounded residual
+TOTAL 1432772864 BOUNDED_NON_AP 89626752 UNBOUNDED_NON_AP 1337552017 SAP 5594095 NON_AP 1427178769 OPEN 0
+
+===== independent-cover-0.log =====
+PASS independent universe cover prefixes 0:512 cubes 945545 canonical input 4714117 residual images 1335534 sec 15.4456
+
+===== independent-cover-1.log =====
+PASS independent universe cover prefixes 512:1024 cubes 945545 canonical input 4714117 residual images 5450744 sec 14.9671
+
+===== independent-cover-2.log =====
+PASS independent universe cover prefixes 1024:1536 cubes 945545 canonical input 4714117 residual images 5450744 sec 14.5538
+
+===== independent-cover-3.log =====
+PASS independent universe cover prefixes 1536:2048 cubes 945545 canonical input 4714117 residual images 17578546 sec 13.6638
+
+===== independent-cover-4.log =====
+PASS independent universe cover prefixes 2048:2560 cubes 945545 canonical input 4714117 residual images 5450744 sec 14.9176
+
+===== independent-cover-5.log =====
+PASS independent universe cover prefixes 2560:3072 cubes 945545 canonical input 4714117 residual images 17578546 sec 13.7811
+
+===== independent-cover-6.log =====
+PASS independent universe cover prefixes 3072:3584 cubes 945545 canonical input 4714117 residual images 17578546 sec 16.2703
+
+===== independent-cover-7.log =====
+PASS independent universe cover prefixes 3584:4096 cubes 945545 canonical input 4714117 residual images 42715404 sec 13.0693
+
+===== CAPTURED WRAPPER EXIT CODES =====
+catalogue-audit.exit: 0
+palettes.exit: 0
+parity.exit: 0
+pilot.exit: 0
+transfer-clean.exit: 0
+transfer.exit: 1
+
+===== FINAL RAW HASHES RECHECKED =====
+e88b83fb88891af2898636850b36c4ddddb4dabfa1b5e2685219299c3d42063e  early/q4/coverage/wave2/cubes_final.tsv
+404a9fca21312c915441becbfb3096e8fe3a03a22d5a6b0e6997ac1444413d6a  early/q4/coverage/wave3/pool.bin
+55ff1fa052c253f609de45c0ddf2f7cb6f585298b0b62849916e21e8d18c8ce3  early/q4/coverage/wave3/remaining.bin
+bc30267e27ced6bdb4bdfce9c6734db1e3126e7c70172b1212f3c11fb9b6e905  early/q4/coverage/wave3/remaining_final.bin
+8e33adcded87940efe57ddd28a9295f4338d16e0236d35caebb64fb21b6067fd  wave4/b3all/remaining.bin
+d6715e5ed498d740aaae4087ccb912ea333d09401120a772166a2b9e50e261fc  palettes/remaining.bin
+896037adc5a92acabf2a653515e4d055a1667cc5f7dcc5a3a059ab7bca834a61  parity/result/final.bin
+a8b72a286eb3653e72f63772f9f14dfe6ee5fea6bb87d48e652f60d621d28ca7  transfer-clean/final.bin
+7399695e612edc8a236155c6b3a22433dac20ce95ae22513626d4f5b25fe853c  endgame/after_batch3.bin
+8a33d7f093309176b7d4f47e3b062bc134931fa9b36b3f895529fc9353adaf73  finish/final.bin
