@@ -1,0 +1,32 @@
+input.bin: OK
+PASS canonical orbits 2908146 labelled mass 69491392 bounded orbits 1148868 bounded labelled mass 27442550 sec 0.139075
+source rows 94
+sources 94 distinct labelled rules 2256 maxterms 242
+PASS sources 0 94 cited rules 2256 distinct required images 2256 sec 0.696
+pool 2908146 rules 2256 removed 71747 bounded_removed 16025 remaining 2836399 elapsed 0.227342
+PASS pool 2908146 excluded 71747 bounded_excluded 16025 unbounded_excluded 55722 remaining 2836399 bounded_remaining 1132843 unbounded_remaining 1703556 used_rules 1051
+PASS canonical orbits 2836399 labelled mass 67777895 bounded orbits 1132843 bounded labelled mass 27059629 sec 0.164994
+source rows 791
+sources 791 distinct labelled rules 18966 maxterms 475
+PASS sources 0 791 cited rules 18966 distinct required images 18966 sec 3.764
+pool 2836399 rules 18966 removed 432379 bounded_removed 169110 remaining 2404020 elapsed 1.53115
+PASS pool 2836399 excluded 432379 bounded_excluded 169110 unbounded_excluded 263269 remaining 2404020 bounded_remaining 963733 unbounded_remaining 1440287 used_rules 8828
+PASS canonical orbits 2404020 labelled mass 57430945 bounded orbits 963733 bounded labelled mass 23014455 sec 0.112647
+source rows 1416
+sources 1416 distinct labelled rules 33942 maxterms 808
+PASS sources 0 1416 cited rules 33942 distinct required images 33942 sec 12.361
+pool 2404020 rules 33942 removed 1005703 bounded_removed 388432 remaining 1398317 elapsed 5.08736
+PASS pool 2404020 excluded 1005703 bounded_excluded 388432 unbounded_excluded 617271 remaining 1398317 bounded_remaining 575301 unbounded_remaining 823016 used_rules 15897
+PASS canonical orbits 1398317 labelled mass 33356272 bounded orbits 575301 bounded labelled mass 13717382 sec 0.0710467
+source rows 1076
+sources 1076 distinct labelled rules 25776 maxterms 617
+PASS sources 0 1076 cited rules 25776 distinct required images 25776 sec 7.975
+pool 1398317 rules 25776 removed 305477 bounded_removed 120139 remaining 1092840 elapsed 1.67617
+PASS pool 1398317 excluded 305477 bounded_excluded 120139 unbounded_excluded 185338 remaining 1092840 bounded_remaining 455162 unbounded_remaining 637678 used_rules 8810
+PASS canonical orbits 1092840 labelled mass 26047350 bounded orbits 455162 bounded labelled mass 10844555 sec 0.052185
+input.bin: OK
+b1/remaining.bin: OK
+b2/remaining.bin: OK
+bmin/remaining.bin: OK
+b3all/remaining.bin: OK
+PASS wave4 reproduction
