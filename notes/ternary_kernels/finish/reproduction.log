@@ -1,0 +1,17 @@
+input.bin: OK
+PASS 423 packet certs 1500 distinct rules 460 removed 218887 remaining 753 unbounded 218134 bounded
+sources 757 distinct labelled rules 17988 maxterms 686
+pool 218887 rules 17988 removed 13806 bounded_removed 13355 remaining 205081 elapsed 0.30753
+PASS 757 sources 17988 rules 1810 used 13806 removed 205081 remaining 302 unbounded 204779 bounded
+sources 916 distinct labelled rules 21828 maxterms 617
+pool 205081 rules 21828 removed 8693 bounded_removed 8398 remaining 196388 elapsed 0.264393
+PASS 916 sources 21828 rules 1624 used 8693 removed 196388 remaining 7 unbounded 196381 bounded
+sources 7 distinct labelled rules 144 maxterms 9
+pool 196388 rules 144 removed 8 bounded_removed 1 remaining 196380 elapsed 0.00501491
+PASS 7 sources 144 rules 7 used 8 removed 196380 remaining 0 unbounded 196380 bounded
+input.bin: OK
+after-packets.bin: OK
+after-finite1.bin: OK
+after-finite2.bin: OK
+final.bin: OK
+PASS: no unbounded residual mask; 196380 bounded open.

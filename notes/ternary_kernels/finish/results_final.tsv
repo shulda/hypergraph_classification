@@ -1,0 +1,6 @@
+stage	open_total	unbounded	bounded
+input	219347	1213	218134
+packets	218887	753	218134
+finite1	205081	302	204779
+finite2	196388	7	196381
+finite3	196380	0	196380
