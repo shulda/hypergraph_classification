@@ -1,0 +1,31 @@
+# Products of arbitrary monochromatic-base link templates
+
+Scope: as in WORKLOG.md, complete symmetric triple-coloured structures with all allowed types on three vertices, and allowed tetrahedron multisets T on finite palette P. Ordinary AP is the negative target. This generalizes the independent two-cut construction in `../parity_transfer/BLOCK_TRANSFER.md`; no parity quotient is assumed.
+
+## Product template obstruction (proved)
+
+Fix t in P with tttt allowed. A link template on k nonempty groups is a symmetric k-by-k matrix A of nonempty subsets of P (including diagonal entries) such that
+
+    t a b c in T  for all i,j,h (possibly repeated), a in A_ij, b in A_ih, c in A_jh.
+
+Let B be another such template on l groups. For each of the k*l joint groups (i,p), take N vertices. Give all base triples colour t. For every unordered pair of distinct base vertices in joint groups (i,p),(j,q), independently choose its ordered pair of link colours from the full Cartesian product W=A_ij x B_pq, uniformly. Every tetrahedron in either factor is legal, by the template condition (including repeated indices) and tttt.
+
+For fixed q0=|P|, as N grows, simultaneously every pair of subsets of distinct joint groups of size ceil(N/q0) sees every prescribed ordered pair label; also every such subset of a single group sees every label on its unordered vertex pairs. Proof: for any fixed label, the probability of missing it in a specified rectangle or internal subset is at most exp(-Omega(N^2)); the number of subsets/rectangles is at most 2^(2N) times a constant depending on k,l,q0. Union bound gives the desired richness for all sufficiently large N. If a pair label is off-diagonal, richness makes the links distinct, so identification is impossible.
+
+If a strong amalgam exists, select a monochromatic subset of size at least ceil(N/q0) for the new colours in each joint group. Write z_ip for its colour. Richness implies
+
+    a b z_ip z_jq in T for all a in A_ij, b in B_pq,
+
+including constraints i=j,p=q (loops). Conversely, any such assignment gives a strong amalgam of *any* diagram constructed using the template palettes by assigning each entire joint group its chosen colour. Thus a non-diagonal product template with an unsatisfiable block CSP is an AP obstruction. These are sufficient negative certificates, not a necessity theorem for arbitrary AP failure.
+
+## Maximal templates (proved reduction)
+
+For fixed t,T and k, legality is downward closed in each nonempty palette coordinate. Every legal template is contained in an inclusion-maximal legal template. Increasing any palette can only add requirements on the block assignment, so a failed block CSP stays failed; an off-diagonal label remains present. Therefore it suffices to search maximal templates. Maximality is checked by adding one colour in one coordinate: if any proper extension is legal then a single such addition is legal. The two link templates can be independently relabelled in their group indices; this only permutes the joint groups. Interchanging the factors also preserves the obstruction.
+
+For k=2, choose L0,C01,L1. Required types are tttt, t+L_i^3, t+L_i+C01^2. The program enumerates 15^3 palette assignments at q0=4 (quotient by two-group swap), filters local legality and maximality, and solves the full 4-variable CSP for pairs of maximal templates. The 16-bit binary relation for palettes A,B is the intersection of R_ab over a in A,b in B. For k=3 use three diagonal palettes L_i and three cross palettes C_ij. Conditions: all t+L_i^3, all t+L_i+C_ij^2 at both endpoints, and t+C01+C02+C12. Sort cross palettes by S3 symmetry; for each cross tuple, find maximal possible diagonal palettes independently; check single-colour extensions on cross coordinates. In 3x3 the remaining equal-cross-palette symmetry is also quotiented. In 3x2 an equal-cross tie can retain duplicates, harmless. The raw k=3 space is 15^6, reduced to at most 680 ordered multisets of three cross palettes and three independent lists of admissible maximal diagonal palettes. Test the product CSP by depth-first assignment, 4^4,4^6 or4^9 in worst case, with prefix constraint pruning and loop domains. Input is a canonical mask list; no enumeration over actual large structures. Nontrivial off-diagonal labels explicitly checked. The search caps are hard limits; independently checked negative certificates do not require a separate proof of complete coverage by this search.
+
+This mechanism is more general than the two-cut templates, even with no change to the monochromatic base. The broader question of whether an arbitrary number of link groups suffices for all non-AP classes remains open. Do not equate this with a positive amalgamation strategy or with a relative partial-completion obstruction.
+
+## Computed effect on the preceding checkpoint
+
+Input frozen at bc2679b: 395412 masks including26115 unbounded, SHA256 a8b72a286eb3653e72f63772f9f14dfe6ee5fea6bb87d48e652f60d621d28ca7. All type masks use the lexicographic sorted quadruple list, 35 allowed bits. The three block filters use C++17 and independently validate each credited witness using a Python checker enumerating all local triangle assignments and all complete block-colour assignments with valid prefix pruning (full palette, no parity). They remove respectively6872,7674,1777 unbounded masks. Raw template records are TSV mask, base colour t, palette masks. For k=2, encode L0,C01,L1 in successive four-bit chunks; k=3 uses six integers L0,L1,L2,C01,C02,C12. Both3 records contain two six-integer tuples. All positive statuses unchanged. Actual search loops 0.084,0.278,0.178 seconds; pilots 500 masks each,5s outer cap,4s internal. Full runs10/12/12s outer caps,8/10/10 internal; all processed all intended unbounded input. Pilot removal counts143/195/93. Maximal template counts per base/target scan bounded by78 (2x2),362 (3x2),126 (3x3) in observed completed scans (3x2 counts only visited templates). No extrapolation to all palette sizes. All completed output rows flushed. Audit of 3x3 initially had a leftover range bound six from 3x2 and raised KeyError; corrected to nine before any exclusions credited. Rerun audit and clean reproduction both passed. The proofs concern exactly those negative certificates that were verified.

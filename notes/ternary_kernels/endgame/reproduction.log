@@ -1,0 +1,27 @@
+pool.bin: OK
+processed 26115 removed 6872 templates 141976 pairs 323912 max_templates 78 elapsed 0.0827669
+PASS 6872 block witnesses; remaining 388540 unbounded 19243 sha256 0232f75a082d68de48c7301a960bc35b4e62fedcab08ae7ccbf2e760b9e4dddb
+processed 19243 removed 7674 templates 107195 pairs 651109 max_templates 362 elapsed 0.23955
+PASS 7674 block witnesses; remaining 380866 unbounded 11569 sha256 49d063c027685e20c1e64aa671cc5c1f1d3e399691a6423a169e8fce50c5690b
+processed 11569 removed 1777 templates 51770 pairs 241841 max_templates 126 elapsed 0.173255
+PASS 1777 block witnesses; remaining 379089 unbounded 9792 sha256 425caa0e90887ac482caea15581a378b8396d0ee1e10e563727574567190593b
+BLOCK STAGES EXIT 0
+sources 1511 distinct labelled rules 35844 maxterms 720
+pool 379089 rules 35844 removed 90916 bounded_removed 85831 remaining 288173 elapsed 0.782688
+PASS 1511 sources 35844 rules 5625 used 90916 removed 288173 remaining 4707 unbounded 283466 bounded
+FINITE STAGE 1 EXIT 0
+sources 2289 distinct labelled rules 54516 maxterms 708
+pool 288173 rules 54516 removed 51642 bounded_removed 48909 remaining 236531 elapsed 0.871834
+PASS 2289 sources 54516 rules 5729 used 51642 removed 236531 remaining 1974 unbounded 234557 bounded
+FINITE STAGE 2 EXIT 0
+sources 914 distinct labelled rules 21732 maxterms 632
+pool 236531 rules 21732 removed 17184 bounded_removed 16423 remaining 219347 elapsed 0.325728
+PASS 914 sources 21732 rules 2293 used 17184 removed 219347 remaining 1213 unbounded 218134 bounded
+FINITE STAGE 3 EXIT 0
+after_two.bin: OK
+after_three.bin: OK
+after_both3.bin: OK
+after_batch1.bin: OK
+after_batch2.bin: OK
+after_batch3.bin: OK
+PASS: all staged reproduction phases exit 0, all six hashes match
