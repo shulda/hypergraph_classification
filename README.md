@@ -12,3 +12,6 @@ See WORKLOG.md for the research state as it is developed.
 
 ## Current result (2026-12-10)
 The three-colour classification is complete by an independently audited certificate census: 272 SAP and 5456 non-AP orbits. See [the theorem](notes/q3_theorem.md). Run `bash reproduce-complete.sh output` to reproduce every certificate and the full classification table. The main research branch is now q=4; q=5 remains symbolic. Historical intermediate tables are retained for audit.
+
+## Current result (2026-12-11)
+The four-colour classification is now complete: 5,594,095 AP/SAP orbits, all unbounded, and 1,427,178,769 non-AP orbits. The [unbounded theorem](notes/ternary_kernels/finish/Q4_THEOREM.md) is computer-assisted and depends on the historical audited certificate chain; the [uniform finite theorem](notes/finite_sector/FINITE_THEOREM.md) proves that no bounded mask for any q>=3 has AP, using classical finite permutation-group classification results. The only bounded AP cases for q>=1 are q=1 with no allowed tetrahedron, and q=2 with just type 0011. The next steps are a consolidated audit/write-up and symbolic q=5 classification.
