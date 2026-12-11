@@ -1,0 +1,166 @@
+{
+  "q": 3,
+  "initial": [
+    {
+      "family": "constant",
+      "cube": [
+        63,
+        0
+      ]
+    },
+    {
+      "family": "parity_1+2",
+      "cube": [
+        7225,
+        966
+      ]
+    }
+  ],
+  "records": [
+    {
+      "cube": [
+        63,
+        0
+      ],
+      "proof": [
+        "initial",
+        "constant"
+      ]
+    },
+    {
+      "cube": [
+        7368,
+        0
+      ],
+      "proof": [
+        "initial",
+        "constant"
+      ]
+    },
+    {
+      "cube": [
+        29472,
+        0
+      ],
+      "proof": [
+        "initial",
+        "constant"
+      ]
+    },
+    {
+      "cube": [
+        5293,
+        10578
+      ],
+      "proof": [
+        "initial",
+        "parity_1+2"
+      ]
+    },
+    {
+      "cube": [
+        7225,
+        966
+      ],
+      "proof": [
+        "initial",
+        "parity_1+2"
+      ]
+    },
+    {
+      "cube": [
+        20779,
+        10900
+      ],
+      "proof": [
+        "initial",
+        "parity_1+2"
+      ]
+    },
+    {
+      "cube": [
+        21864,
+        10900
+      ],
+      "proof": [
+        "initial",
+        "parity_1+2"
+      ]
+    },
+    {
+      "cube": [
+        22184,
+        10578
+      ],
+      "proof": [
+        "initial",
+        "parity_1+2"
+      ]
+    },
+    {
+      "cube": [
+        28729,
+        966
+      ],
+      "proof": [
+        "initial",
+        "parity_1+2"
+      ]
+    }
+  ],
+  "active": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "prime_orbits": [
+    {
+      "required": [
+        "0000",
+        "0001",
+        "0002",
+        "0011",
+        "0012",
+        "0022"
+      ],
+      "forbidden": [],
+      "free": 9,
+      "orbit_size": 3,
+      "cube": [
+        63,
+        0
+      ]
+    },
+    {
+      "required": [
+        "0000",
+        "0002",
+        "0011",
+        "0022",
+        "0112",
+        "1111",
+        "1122"
+      ],
+      "forbidden": [
+        "0001",
+        "0012",
+        "0111",
+        "0122",
+        "1112",
+        "1222"
+      ],
+      "free": 2,
+      "orbit_size": 6,
+      "cube": [
+        5293,
+        10578
+      ]
+    }
+  ]
+}

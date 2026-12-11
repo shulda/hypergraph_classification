@@ -1,0 +1,3 @@
+PASS 6532 negative envelope witnesses, 23 independently exhaustive leaf AP6 tests
+PASS direct AP4/AP5 flags (both palette sizes), AP6 witness/envelope coverage: 637678 masks; AP5 classes 364806/637648, AP6 two-palette classes 61
+elapsed=6.13 RSS=2432 KiB

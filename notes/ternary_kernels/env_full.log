@@ -1,0 +1,2 @@
+shapes=45475 input_marked_orbits=493317 kernels_processed=3104 entries_processed=493317 calls=6555 fail=6532 leaves=23 kept=61 removed=493256 groups_kept=2 maxdepth=10 total_bad4_patterns=6339190 masks_with_pass=61 fully_processed_masks=637678 full_masks_with_pass=61 secs=0.373042
+elapsed=0.55 RSS=30456 KiB

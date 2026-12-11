@@ -1,0 +1,2 @@
+s=2 masks=637678 hit=22 marked=3826068 AP4_marked=3365449 AP4_masks=637671 AP4_marked_orbits=3350154 AP4_kernels=88188 AP4_maxgroup=2381 AP5_kernel_only_fail=83796 AP5_marked=496878 AP5_masks=364806 AP5_marked_orbits=493317 AP5_kernels=3104 AP5_maxgroup=2381 AP5_singletons=98 AP5_union_pass=3021
+elapsed=0.81 RSS=87804 KiB

@@ -1,0 +1,4 @@
+Known union q=3: 268 constant orbits + 4 others = 272
+PASS q=3: 9 initial labelled cubes, 9 derivation records, 9 labelled prime cubes, 2 orbits
+Known union q=4: 5593616 constant orbits + 479 others = 5594095
+PASS q=4: 65 initial labelled cubes, 149 derivation records, 65 labelled prime cubes, 6 orbits

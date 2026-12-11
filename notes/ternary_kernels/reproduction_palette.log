@@ -1,0 +1,22 @@
+pool.bin: OK
+s=2 masks=637678 hit=22 marked=3826068 AP4_marked=3365449 AP4_masks=637671 AP4_marked_orbits=3350154 AP4_kernels=88188 AP4_maxgroup=2381 AP5_kernel_only_fail=83796 AP5_marked=496878 AP5_masks=364806 AP5_marked_orbits=493317 AP5_kernels=3104 AP5_maxgroup=2381 AP5_singletons=98 AP5_union_pass=3021
+s=3 masks=637678 hit=31 marked=2550712 AP4_marked=2546510 AP4_masks=637678 AP4_marked_orbits=2537509 AP4_kernels=1123672 AP4_maxgroup=16 AP5_kernel_only_fail=211835 AP5_marked=2253629 AP5_masks=637648 AP5_marked_orbits=2245128 AP5_kernels=907367 AP5_maxgroup=16 AP5_singletons=401392 AP5_union_pass=907314
+shapes=45475 input_marked_orbits=493317 kernels_processed=3104 entries_processed=493317 calls=6555 fail=6532 leaves=23 kept=61 removed=493256 groups_kept=2 maxdepth=10 total_bad4_patterns=6339190 masks_with_pass=61 fully_processed_masks=637678 full_masks_with_pass=61 secs=0.371669
+PASS 6532 negative envelope witnesses, 23 independently exhaustive leaf AP6 tests
+PASS direct AP4/AP5 flags (both palette sizes), AP6 witness/envelope coverage: 637678 masks; AP5 classes 364806/637648, AP6 two-palette classes 61
+PASS all five palette SAT witnesses, covering 61 survivors; witnesses 0 and 4 suffice.
+Unrestricted exact reuse: 120 labelled rules; 588 new non-AP orbits; 38 bounded; 550 unbounded
+Updated pool: 1092252 bounded 455124 unbounded 637128
+raw SHA256 d6715e5ed498d740aaae4087ccb912ea333d09401120a772166a2b9e50e261fc
+gzip SHA256 140df80159e52179d5316b445f89eff0b61d4a87b45968b62640eccc0d2dd248
+full2.flags.tsv: OK
+full2.kernels.tsv: OK
+full3.flags.tsv: OK
+full3.kernels.tsv: OK
+env_full.flags.tsv: OK
+env_full.fails.tsv: OK
+env_full.leaves.tsv: OK
+palette_sat_unrestricted_exclusions.tsv: OK
+remaining.bin: OK
+PASS palette-kernel census, audited witness coverage and unrestricted exclusions
+elapsed=22.17 RSS=166380 KiB
