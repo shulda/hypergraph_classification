@@ -19,3 +19,8 @@ The four-colour classification is now complete: 5,594,095 AP/SAP orbits, all unb
 ## Consolidated four-colour theorem and verifier
 
 The canonical statement and proof are now in [CLASSIFICATION.md](notes/q4_consolidated/CLASSIFICATION.md). The complete certificate chain was freshly replayed from the original tracked witnesses, with a second independent full-universe coverage checker and an independent count of all positive families. See [REPRODUCTION.md](notes/q4_consolidated/REPRODUCTION.md) and [actual audit logs](notes/q4_consolidated/AUDIT_LOG.txt). Run `bash reproduce-q4.sh NEW_OUTPUT_DIRECTORY` from the repository root. No cached Library checkpoints or SAT solver are required. The assembled wrapper was validated stage-wise, not as one uninterrupted run. Older notes are retained for provenance. The main research branch is now q=5, unbounded sector only.
+
+
+## Complete (4,5) three-colour theorem (2026-12-12)
+
+The higher-uniformity three-colour classification is closed: 16,308 AP=SAP orbits, 335,308 non-AP orbits, no open cases. Exactly constant and rank-one parity mechanisms. See [the theorem](notes/r4q3/CLASSIFICATION.md) and WORKLOG. A complete ten-wave replay from exact archived sources passed with exit 0; consolidated reproduction bundle in Library (linked by exact name/IDs in the theorem). Next step mathematical review/paper preparation, then higher-uniformity frontier. No further three-colour (4,5) discovery needed.
