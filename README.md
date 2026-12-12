@@ -24,3 +24,8 @@ The canonical statement and proof are now in [CLASSIFICATION.md](notes/q4_consol
 ## Complete (4,5) three-colour theorem (2026-12-12)
 
 The higher-uniformity three-colour classification is closed: 16,308 AP=SAP orbits, 335,308 non-AP orbits, no open cases. Exactly constant and rank-one parity mechanisms. See [the theorem](notes/r4q3/CLASSIFICATION.md) and WORKLOG. A complete ten-wave replay from exact archived sources passed with exit 0; consolidated reproduction bundle in Library (linked by exact name/IDs in the theorem). Next step mathematical review/paper preparation, then higher-uniformity frontier. No further three-colour (4,5) discovery needed.
+
+
+## Complete (5,6) two-colour classification (2026-12-12)
+
+[The theorem](notes/r5q2/THEOREM.md): 72 orbits, 17 AP=SAP (16 constant, one full even parity), 55 non-AP, no remaining cases. New general geometric and probabilistic obstructions, bounded theorem for every r>=5. Reproduction archive in Library; independent checker passed. Internal mathematical review of previous (4,5) q3 found no substantive flaw. Next main: (5,6) q3.
